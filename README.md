@@ -13,7 +13,7 @@ For beginners, engineering students, engineers, developers and company teams who
 | 3. Technical deep dive | Python, MCP tools, COM and Solid Edge API | Understand what happens behind a tool call |
 | 4. Practical exercises | Create, modify and assemble CAD models | Complete engineering tasks with MCP |
 | 5. Technical reference | Tool behaviour and troubleshooting | Understand capabilities and limitations |
-| 6. Testing and evaluation | Test evidence and improvement ideas | Evaluate results reliably |
+| 6. Testing and evaluation | Apply a structured test process | Evaluate results reliably (records are stored separately) |
 
 Lessons stay concise and use diagrams and practical checkpoints. Each topic answers: **What am I doing? Why does it matter? What happens behind the scenes?**
 
@@ -39,7 +39,7 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 
 - **Practical exercises:** guided CAD tasks, from simple parts to engineering challenges.
 - **Technical reference:** tool explanations, setup notes and known limitations.
-- **Testing and evaluation:** recorded results, errors and suggestions.
+- **Testing and evaluation:** detailed test plans, results, errors and suggestions are maintained in a separate private repository.
 
 ## Important notes
 
@@ -56,7 +56,7 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 - `02_Setup_and_Connection/` — setup learning module.
 - `03_Technical_Deep_Dive/` — how the Python MCP server works.
 - `Documentation/` — detailed client setup guides, architecture and known limitations.
-- `Testing/` — test plan, results, errors and improvement suggestions.
+- Testing records are maintained separately in a private repository and are not included here.
 - `Future_Development/` — potential improvements.
 
 **Learning principle:** understand the operation, understand why it is needed, then explore the technology behind it.
