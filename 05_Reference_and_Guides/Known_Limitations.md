@@ -13,4 +13,4 @@ The [upstream SolidEdge-MCP project](https://github.com/tylerwagler/SolidEdge-MC
 - **Sketch close:** A rectangle returned validation code -103, but extrusion succeeded (TC-016, TC-018).
 - **Overwrite protection:** Saving an existing path is refused unless `overwrite` is enabled, avoiding a blocking modal prompt (TC-013).
 
-Assemblies beyond colour, sheet metal and export remain untested. See the [test plan](../Testing/Test_Plan.md).
+Assemblies beyond colour, sheet metal and export remain untested. Detailed test evidence is held in the [private testing repository](https://github.com/r4mentea/MCP-testing-private-).

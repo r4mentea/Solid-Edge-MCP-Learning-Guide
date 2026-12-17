@@ -12,34 +12,38 @@ For beginners, engineering students, engineers, developers and company teams who
 | 2. Setup and connection | Prepare the environment and connect an LLM client | Establish a working connection |
 | 3. Technical deep dive | Python, MCP tools, COM and Solid Edge API | Understand what happens behind a tool call |
 | 4. Practical exercises | Create, modify and assemble CAD models | Complete engineering tasks with MCP |
-| 5. Technical reference | Tool behaviour and troubleshooting | Understand capabilities and limitations |
-| 6. Testing and evaluation | Apply a structured test process | Evaluate results reliably (records are stored separately) |
+| 5. Reference and guides | Client setup, architecture and troubleshooting | Find instructions and understand limitations |
+| 6. Future development | Potential improvements | Explore what could be improved |
 
 Lessons stay concise and use diagrams and practical checkpoints. Each topic answers: **What am I doing? Why does it matter? What happens behind the scenes?**
 
 ## Start learning
 
 ### 1. Foundations
-- [Module 01 — Introduction to MCP](Foundations/01_Introduction_to_MCP.md)
+- [Module 01 — Introduction to MCP](01_Foundations/01_Introduction_to_MCP.md)
 
 ### 2. Setup and connection
 - [Module 02 — Setup and connection](02_Setup_and_Connection/02_Setup_and_Connection.md)
 - Choose the detailed guide for your LLM client:
-  - [Claude Desktop setup](Documentation/Claude_Setup.md)
-  - [ChatGPT Desktop setup](Documentation/ChatGPT_Desktop_Setup.md)
-  - [Gemini CLI setup](Documentation/Gemini_CLI_Setup.md)
+  - [Claude Desktop setup](05_Reference_and_Guides/Claude_Setup.md)
+  - [ChatGPT Desktop setup](05_Reference_and_Guides/ChatGPT_Desktop_Setup.md)
+  - [Gemini CLI setup](05_Reference_and_Guides/Gemini_CLI_Setup.md)
 
 These guides cover local setup paths. A local STDIO MCP server is different from a remotely hosted MCP server URL.
 
 ### 3. Technical deep dive
 - [Module 03 — How the MCP server works](03_Technical_Deep_Dive/03_How_the_MCP_Server_Works.md)
-- [MCP architecture and verified connection](Documentation/MCP_Architecture.md)
+- [MCP architecture and verified connection](05_Reference_and_Guides/MCP_Architecture.md)
 
-## Practical learning and reference
+### 4. Practical exercises
+- [Guided CAD exercises](04_Practical_Exercises/README.md)
 
-- [**Practical exercises**](Practical_Exercises/README.md): guided, verified CAD tasks, from simple parts to engineering challenges.
-- **Technical reference:** tool explanations, setup notes and known limitations.
-- **Testing and evaluation:** detailed test plans, results, errors and suggestions are maintained in a separate private repository.
+## Reference and future development
+
+- [Known limitations](05_Reference_and_Guides/Known_Limitations.md)
+- [Flaws and MCP limitations](FLAWS_AND_MCP_LIMITATIONS.md)
+- Potential improvements are listed in [Future Development](06_Future_Development/Improvement_Proposals.md).
+- Detailed test plans, results, errors and suggestions are maintained in a separate private repository.
 
 ## Important notes
 
@@ -52,11 +56,12 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 
 ## Repository map
 
-- `Foundations/` — MCP concepts.
+- `01_Foundations/` — MCP concepts.
 - `02_Setup_and_Connection/` — setup learning module.
 - `03_Technical_Deep_Dive/` — how the Python MCP server works.
-- `Documentation/` — detailed client setup guides, architecture and known limitations.
+- `04_Practical_Exercises/` — guided CAD exercises with verification steps.
+- `05_Reference_and_Guides/` — detailed client setup guides, architecture and known limitations.
+- `06_Future_Development/` — potential improvements.
 - Testing records are maintained separately in a private repository and are not included here.
-- `Future_Development/` — potential improvements.
 
 **Learning principle:** understand the operation, understand why it is needed, then explore the technology behind it.
