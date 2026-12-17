@@ -1,0 +1,76 @@
+# Module 03 — How the MCP Server Works
+
+**Goal:** Understand how a chat request becomes a Solid Edge action.
+
+You do not need to understand every Python file. Just learn the main flow.
+
+## 1. The flow
+
+```mermaid
+flowchart TD
+    A["You ask the LLM"] --> B["LLM selects an MCP tool"]
+    B --> C["Python MCP server"]
+    C --> D["Python automation code"]
+    D --> E["Windows COM"]
+    E --> F["Solid Edge performs the action"]
+    F --> G["Result returns to the LLM"]
+```
+
+## 2. What is an MCP tool?
+
+A **tool** is a function the LLM can request.
+
+For example, the Solid Edge server provides sketch tools such as `draw`. The tool receives the requested shape and coordinates, then passes the work to the Python sketch manager.
+
+A simplified example:
+
+```python
+def draw(shape, x1, y1, x2, y2):
+    if shape == "line":
+        return sketch_manager.draw_line(x1=x1, y1=y1, x2=x2, y2=y2)
+```
+
+This is a simplified teaching example. The actual server supports more shapes and validates inputs.
+
+## 3. How does the server make tools available?
+
+The server uses FastMCP to register its tools. The project groups tool functions by task, such as sketching, documents and assemblies.
+
+For example, the actual sketching module registers its tools like this:
+
+```python
+register_tool(mcp, draw, tags={"sketch"})
+```
+
+The registration helper also makes sure tool calls run on the server's COM worker thread and applies tool safety information.
+
+## 4. How does Python reach Solid Edge?
+
+The server uses **COM automation** through the Python package `pywin32`.
+
+When connecting, it first tries to attach to an existing Solid Edge session. If needed, it can start a new one.
+
+The connection code uses:
+
+```python
+win32com.client.GetActiveObject("SolidEdge.Application")
+```
+
+Python can then call Solid Edge API methods through the COM connection.
+
+## 5. Where to look in the source code
+
+You can explore these files in the [upstream SolidEdge-MCP repository](https://github.com/tylerwagler/SolidEdge-MCP):
+
+- [`server.py`](https://github.com/tylerwagler/SolidEdge-MCP/blob/master/src/solidedge_mcp/server.py) — creates the MCP server.
+- [`tools/sketching.py`](https://github.com/tylerwagler/SolidEdge-MCP/blob/master/src/solidedge_mcp/tools/sketching.py) — defines sketch tools.
+- [`tools/_registry.py`](https://github.com/tylerwagler/SolidEdge-MCP/blob/master/src/solidedge_mcp/tools/_registry.py) — registers tools and prepares calls.
+- [`backends/connection.py`](https://github.com/tylerwagler/SolidEdge-MCP/blob/master/src/solidedge_mcp/backends/connection.py) — connects Python to Solid Edge.
+
+## Knowledge checkpoint
+
+1. What is an MCP tool?
+2. What does Python do between the LLM and Solid Edge?
+3. What is COM used for?
+
+**Remember:** the LLM chooses and requests a tool, Python runs the automation logic, and Solid Edge performs the CAD operation.
