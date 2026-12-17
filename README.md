@@ -37,7 +37,7 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 
 ## Practical learning and reference
 
-- **Practical exercises:** guided CAD tasks, from simple parts to engineering challenges.
+- [**Practical exercises**](Practical_Exercises/README.md): guided, verified CAD tasks, from simple parts to engineering challenges.
 - **Technical reference:** tool explanations, setup notes and known limitations.
 - **Testing and evaluation:** detailed test plans, results, errors and suggestions are maintained in a separate private repository.
 
