@@ -32,9 +32,8 @@ Lessons stay concise and use diagrams and practical checkpoints. Each topic answ
 These guides cover local setup paths. A local STDIO MCP server is different from a remotely hosted MCP server URL.
 
 ### 3. Technical deep dive
-- [Current MCP architecture and verified connection](Documentation/MCP_Architecture.md)
-
-Further lessons will explain the Python implementation, MCP tool definitions, COM automation and Solid Edge API.
+- [Module 03 — How the MCP server works](03_Technical_Deep_Dive/03_How_the_MCP_Server_Works.md)
+- [MCP architecture and verified connection](Documentation/MCP_Architecture.md)
 
 ## Practical learning and reference
 
@@ -55,6 +54,7 @@ Further lessons will explain the Python implementation, MCP tool definitions, CO
 
 - `Foundations/` — MCP concepts.
 - `02_Setup_and_Connection/` — setup learning module.
+- `03_Technical_Deep_Dive/` — how the Python MCP server works.
 - `Documentation/` — detailed client setup guides, architecture and known limitations.
 - `Testing/` — test plan, results, errors and improvement suggestions.
 - `Future_Development/` — potential improvements.
