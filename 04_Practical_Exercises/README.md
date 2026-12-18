@@ -1,6 +1,18 @@
 # Practical Exercises
 
-Learn Solid Edge MCP by completing small CAD tasks and checking the actual model.
+Learn Solid Edge MCP in two stages: first practise individual features, then combine them to create useful objects.
+
+## 1. Feature Learning
+
+Learn one operation at a time, such as sketching, extrusion, cutting, fillets, chamfers and patterns.
+
+[Open Feature Learning](01_Feature_Learning/README.md)
+
+## 2. Engineering Projects
+
+Apply what you have learned to practical designs such as a cup, water bottle, computer mouse, desk lamp and water-tank platform.
+
+[Open Engineering Projects](02_Engineering_Projects/README.md)
 
 ## How to use an exercise
 
@@ -15,19 +27,10 @@ flowchart LR
     A["Your instruction"] --> B["LLM selects MCP tools"]
     B --> C["MCP server runs the operation"]
     C --> D["Solid Edge model"]
-    D --> E["Inspect and verify"]
+    D --> E["Inspect and improve"]
 ```
 
-## Exercise pathway
-
-| Exercise | Task | Verified reference |
-|---|---|---|
-| 01 | Sketch and extrude a block | TC-016, TC-018 |
-| 02 | Cut a centred through-hole | TC-020 |
-| 03 | Apply a fillet or chamfer | TC-021, TC-022 |
-| 04 | Create and pattern holes | TC-024, TC-025 |
-
-All four exercises are based on operations completed and checked in Solid Edge 2026. The evidence comes from the project's private test records. A successful tool response alone is not proof that a model is correct.
+The four feature exercises are based on operations completed and checked in Solid Edge 2026. The engineering projects are starter challenges, not verified finished models. Always inspect the actual model; a successful tool response alone does not prove the geometry is correct.
 
 ## Before you start
 
@@ -35,14 +38,3 @@ All four exercises are based on operations completed and checked in Solid Edge 2
 - Save each exercise as a separate part file.
 - If the result differs, stop and inspect the model before continuing.
 - Tool names and availability can vary by server version. Describe the design task clearly; let the LLM identify the available tools.
-
-## Exercises
-
-- [01 — Sketch and extrude a block](01_Sketch_and_Extrude.md)
-- [02 — Cut a centred through-hole](02_Cut_a_Through_Hole.md)
-- [03 — Fillet and chamfer edges](03_Fillet_and_Chamfer.md)
-- [04 — Create and pattern holes](04_Hole_Pattern.md)
-
-## Verification principle
-
-Check the geometry in Solid Edge. Where available, use model-query tools to confirm dimensions, volume, surface area or bounding box. Compare both the visual result and the reported geometry.
