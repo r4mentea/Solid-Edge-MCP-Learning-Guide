@@ -75,6 +75,10 @@ flowchart TD
 
 The LLM does not directly draw geometry. It requests available tools; the server's implementation carries out the work through Solid Edge's automation interface.
 
+### A connection example
+
+With the Claude Desktop setup in this learning hub, Claude Desktop launches the MCP server locally and communicates with it over **STDIO**. The Python server then uses **Windows COM automation** to communicate with Solid Edge. Other LLM clients may use a different connection setup; follow the relevant client guide in Section 2.
+
 ## 3. What happens when you make a CAD request?
 
 Imagine asking:
