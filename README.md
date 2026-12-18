@@ -11,9 +11,8 @@ For beginners, engineering students, engineers, developers and company teams who
 | 1. Foundations | MCP terminology, architecture and MCP-assisted CAD | Explain how a request reaches Solid Edge |
 | 2. Setup and connection | Prepare the environment and connect an LLM client | Establish a working connection |
 | 3. Technical deep dive | Python, MCP tools, COM and Solid Edge API | Understand what happens behind a tool call |
-| 4. Practical exercises | Create, modify and assemble CAD models | Complete engineering tasks with MCP |
+| 4. Practical exercises | Learn individual CAD features, then build engineering objects | Apply modelling skills to practical designs |
 | 5. Reference and guides | Architecture and troubleshooting | Find supporting information and understand limitations |
-| 6. Future development | Potential improvements | Explore what could be improved |
 
 Lessons stay concise and use diagrams and practical checkpoints. Each topic answers: **What am I doing? Why does it matter? What happens behind the scenes?**
 
@@ -36,14 +35,14 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 - [MCP architecture and verified connection](05_Reference_and_Guides/MCP_Architecture.md)
 
 ### 4. Practical exercises
-- [Guided CAD exercises](04_Practical_Exercises/README.md)
+- [Feature Learning](04_Practical_Exercises/01_Feature_Learning/README.md) — learn one Solid Edge feature at a time.
+- [Engineering Projects](04_Practical_Exercises/02_Engineering_Projects/README.md) — combine features to create useful objects and solve design challenges.
 
-## Reference and future development
-
+### 5. Reference and guides
 - [Known limitations](05_Reference_and_Guides/Known_Limitations.md)
 - [Flaws and MCP limitations](FLAWS_AND_MCP_LIMITATIONS.md)
-- Potential improvements are listed in [Future Development](06_Future_Development/Improvement_Proposals.md).
-- Detailed test plans, results, errors and suggestions are maintained in a separate private repository.
+
+Detailed test plans, results, errors and improvement suggestions are maintained in a separate private repository.
 
 ## Important notes
 
@@ -59,9 +58,9 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 - `01_Foundations/` — MCP concepts.
 - `02_Setup_and_Connection/` — setup module and detailed Claude, ChatGPT and Gemini connection guides.
 - `03_Technical_Deep_Dive/` — how the Python MCP server works.
-- `04_Practical_Exercises/` — guided CAD exercises with verification steps.
+- `04_Practical_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
+- `04_Practical_Exercises/02_Engineering_Projects/` — guided object-design challenges.
 - `05_Reference_and_Guides/` — architecture and known limitations.
-- `06_Future_Development/` — potential improvements.
-- Testing records are maintained separately in a private repository and are not included here.
+- Testing records and internal improvement tracking are maintained separately in a private repository.
 
-**Learning principle:** understand the operation, understand why it is needed, then explore the technology behind it.
+**Learning principle:** understand the operation, understand why it is needed, then use it to create something useful.
