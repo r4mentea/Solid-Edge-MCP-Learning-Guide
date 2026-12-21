@@ -47,31 +47,9 @@ MCP can help users:
 
 ## 3. Understanding the architecture
 
-The diagram shows the main components and direction of communication.
+The illustration below shows the main components and how they connect.
 
-```mermaid
-flowchart TD
-    U["User<br/>Natural-language request"]
-    H["MCP host<br/>LLM application"]
-    C["MCP client<br/>Inside the host"]
-    S["Solid Edge MCP server<br/>Python"]
-    P["Automation functions<br/>Tool implementation"]
-    COM["Windows COM / pywin32"]
-    SE["Siemens Solid Edge"]
-
-    U --> H
-    H --> C
-    C <-->|"MCP messages"| S
-    S --> P
-    P --> COM
-    COM <-->|"Solid Edge API calls"| SE
-    SE -->|"Operation result"| COM
-    COM --> P
-    P --> S
-    S -->|"Tool result via MCP"| C
-    C --> H
-    H --> U
-```
+![MCP architecture: from user request to Solid Edge](01_MCP_Architecture.svg)
 
 ### What each component does
 
@@ -93,23 +71,7 @@ Imagine asking:
 
 This is a simplified example. The exact tools and number of calls depend on the server's available capabilities and the LLM's plan.
 
-```mermaid
-sequenceDiagram
-    actor User
-    participant LLM as LLM application
-    participant Client as MCP client
-    participant Server as Python MCP server
-    participant SE as Solid Edge via COM
-
-    User->>LLM: Create a rectangle and extrude it
-    LLM->>Client: Request an appropriate MCP tool
-    Client->>Server: Send tool call
-    Server->>SE: Execute supported CAD operation
-    SE-->>Server: Return operation result
-    Server-->>Client: Return tool result
-    Client-->>LLM: Provide result
-    LLM-->>User: Explain outcome or next step
-```
+![Request journey: from chat message to CAD result](02_Request_to_CAD_Action.svg)
 
 The LLM may need several tool calls—for example, to create a sketch, add geometry, close the sketch and create an extrusion. A successful tool response is not proof that the final model is correct. Inspect the geometry in Solid Edge.
 
