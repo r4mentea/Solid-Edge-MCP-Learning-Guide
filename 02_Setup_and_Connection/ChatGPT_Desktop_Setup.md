@@ -355,29 +355,6 @@ If it starts and remains running, stop it with **Ctrl+C**. If it fails, save the
 
 ## 11. Keep your files organised
 
-| Problem | What to check |
-|---|---|
-| Python command is not recognised | Check Python 3.11 and the Python launcher. Reopen PowerShell. |
-| git is not recognised | Check the Git installation, then close and reopen PowerShell. |
-| uv is not recognised | Reopen PowerShell and check uv's installation directory and PATH. |
-| You do not have VS Code | No problem. VS Code is optional; use Notepad or another text editor for configuration files. |
-| uv sync --all-extras fails | Check Python, internet access and whether package downloads are restricted. |
-| MCP server is not listed | Check the configuration syntax, uv path and repository folder path. Restart the LLM application. |
-| Server fails to start | Run the manual server command in Step 6 and read the error message. |
-| Solid Edge only flashes in the taskbar | The connection may have succeeded. Click Solid Edge in the taskbar. |
-| COM or connection errors | Open Solid Edge manually, confirm it is licensed and retry. |
-| Software installation is blocked | Follow your organisation's IT and cybersecurity approval process. Do not bypass company restrictions. |
-
-To test the server outside the LLM application, open PowerShell and run:
-
-```powershell
-uv --directory "$HOME\GitHub\SolidEdge-MCP" run solidedge-mcp
-```
-
-A startup banner followed by a process that remains running and waits for input indicates that the server started. Press **Ctrl+C** to stop it. Keep the complete error message if it fails.
-
-## 12. Keep your files organised
-
 Keep the upstream MCP server separate from your own test files. For example:
 
 ```text
@@ -391,7 +368,7 @@ C:\Users\YourWindowsUsername\GitHub\
 
 This helps avoid accidentally saving test parts or drafts inside the upstream server folder. Only use CAD files and company data in systems approved by your organisation.
 
-## 13. References
+## 12. References
 
 - ChatGPT desktop app: https://chatgpt.com/
 - OpenAI MCP documentation referenced by the supplied setup material: https://learn.chatgpt.com/docs/extend/mcp
