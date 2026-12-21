@@ -44,9 +44,9 @@ The detailed instructions and configuration differ by LLM application. Use the m
 
 ## 4. Choose your LLM setup guide
 
-- [Claude Desktop — Windows setup](../Documentation/Claude_Setup.md)
-- [ChatGPT Desktop — Windows setup](../Documentation/ChatGPT_Desktop_Setup.md)
-- [Gemini CLI — Windows setup](../Documentation/Gemini_CLI_Setup.md)
+- [Claude Desktop — Windows setup](Claude_Setup.md)
+- [ChatGPT Desktop — Windows setup](ChatGPT_Desktop_Setup.md)
+- [Gemini CLI — Windows setup](Gemini_CLI_Setup.md)
 
 These guides use the local Solid Edge MCP server over STDIO. Gemini CLI is not the same as the Gemini website. Check that your chosen client and account support the required MCP connection method.
 
@@ -74,8 +74,6 @@ Do not begin with a valuable or company-critical CAD file. Use a test document a
 For more help, see the troubleshooting section in your chosen setup guide.
 
 ## Knowledge checkpoint
-
-Before moving on, make sure you can explain:
 
 1. What does Python do in this setup?
 2. Why do you need uv?

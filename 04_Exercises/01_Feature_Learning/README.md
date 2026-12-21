@@ -19,3 +19,5 @@ These exercises teach one operation at a time before you combine them in a large
 4. Complete the verification checklist before moving on.
 
 The exercises are based on operations previously tested in Solid Edge 2026. Always inspect the actual model; a successful tool response alone does not prove the geometry is correct.
+
+For help structuring your instructions, see [Prompt Learning](../../03_Prompt_Learning/01_Introduction_to_Prompting.md).

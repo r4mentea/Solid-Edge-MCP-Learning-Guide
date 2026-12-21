@@ -1,6 +1,6 @@
 # Module 01 — Introduction to MCP
 
-**Purpose:** Understand what MCP is, how it connects an LLM to Solid Edge, and how this differs from a traditional CAD workflow.
+**Purpose:** Understand what MCP is, why it is useful with Solid Edge, and how an MCP connection differs from a traditional CAD workflow.
 
 **Audience:** Beginners, engineering students, engineers, developers and teams learning MCP for Solid Edge.
 
@@ -11,16 +11,14 @@ By the end of this module, you should be able to:
 1. Explain MCP in simple terms.
 2. Identify the main parts of an MCP connection.
 3. Describe how a request travels from an LLM client to Solid Edge and back.
-4. Distinguish MCP communication from the Python automation code.
-5. Explain how MCP-assisted CAD differs from traditional CAD.
+4. Explain why MCP can be useful in a CAD workflow.
+5. Distinguish MCP-assisted CAD from traditional CAD.
 
 ## 1. What is MCP?
 
 **MCP** stands for **Model Context Protocol**. It is an open protocol that standardises how an AI application connects to external tools and sources of information.
 
 In this project, MCP provides a structured way for an LLM application to discover and call tools made available by the Solid Edge MCP server.
-
-A short terminology guide:
 
 | Term | Meaning in this project |
 |---|---|
@@ -35,9 +33,21 @@ A short terminology guide:
 
 **Keep these ideas separate:** MCP is the communication protocol. The MCP server is the program that implements the server side of that protocol. Python is used to write the server and its automation functions. Solid Edge is the CAD application being controlled.
 
-## 2. Understanding the architecture
+## 2. Why use MCP with Solid Edge?
 
-The following diagram shows the main components and the direction of communication.
+Traditional CAD usually requires users to navigate the interface and perform each operation themselves. With MCP, an LLM can interpret a natural-language request and call supported Solid Edge tools on the user's behalf.
+
+MCP can help users:
+- Request supported CAD operations using natural language.
+- Coordinate several supported operations in a sequence.
+- Explore design ideas and make changes through conversation.
+- Reduce repetitive interaction for tasks the server can automate.
+
+**MCP does not automatically make every task faster or easier.** Its usefulness depends on the available tools, the quality of the instructions and the complexity of the model.
+
+## 3. Understanding the architecture
+
+The diagram shows the main components and direction of communication.
 
 ```mermaid
 flowchart TD
@@ -67,25 +77,21 @@ flowchart TD
 
 1. **User:** describes the intended design operation.
 2. **MCP host:** provides the conversation interface and uses its LLM to interpret the request.
-3. **MCP client:** manages the MCP communication with the server.
+3. **MCP client:** manages MCP communication with the server.
 4. **MCP server:** makes supported Solid Edge operations available as tools.
 5. **Python automation functions:** contain the instructions for carrying out each operation.
 6. **COM / pywin32:** provides the Windows automation connection used by this implementation.
-7. **Solid Edge:** receives the supported API operations and changes or reports on the CAD document.
+7. **Solid Edge:** receives supported API operations and changes or reports on the CAD document.
 
 The LLM does not directly draw geometry. It requests available tools; the server's implementation carries out the work through Solid Edge's automation interface.
 
-### A connection example
-
-With the Claude Desktop setup in this learning hub, Claude Desktop launches the MCP server locally and communicates with it over **STDIO**. The Python server then uses **Windows COM automation** to communicate with Solid Edge. Other LLM clients may use a different connection setup; follow the relevant client guide in Section 2.
-
-## 3. What happens when you make a CAD request?
+## 4. What happens when you make a CAD request?
 
 Imagine asking:
 
 > Create a 100 mm × 50 mm rectangle and extrude it by 20 mm.
 
-This is a simplified example of the workflow. The exact tools and number of calls depend on the server's available capabilities and the LLM's plan.
+This is a simplified example. The exact tools and number of calls depend on the server's available capabilities and the LLM's plan.
 
 ```mermaid
 sequenceDiagram
@@ -105,11 +111,9 @@ sequenceDiagram
     LLM-->>User: Explain outcome or next step
 ```
 
-In a real modelling task, the LLM may need several tool calls—for example, to create a sketch, add geometry, close the sketch and create an extrusion. A successful tool response is not proof that the final model is correct. Inspect the geometry in Solid Edge.
+The LLM may need several tool calls—for example, to create a sketch, add geometry, close the sketch and create an extrusion. A successful tool response is not proof that the final model is correct. Inspect the geometry in Solid Edge.
 
-## 4. MCP-assisted CAD versus traditional CAD
-
-MCP does not replace Solid Edge. It adds another way to request and perform supported operations.
+## 5. MCP-assisted CAD versus traditional CAD
 
 | Traditional CAD workflow | MCP-assisted CAD workflow |
 |---|---|
@@ -133,27 +137,11 @@ MCP does not replace Solid Edge. It adds another way to request and perform supp
 - Geometry, dimensions, constraints, material choices and engineering requirements still need validation.
 - The user remains responsible for checking design intent, manufacturability, safety and correctness.
 
-## 5. Why learn what happens behind the scenes?
-
-Understanding the architecture helps you troubleshoot problems.
-
-For example:
-- If the LLM cannot see a tool, check the client-server connection and tool discovery.
-- If a tool is visible but fails, the issue may be in the server function, its inputs or the Solid Edge API call.
-- If the tool reports success but the model is wrong, inspect the actual CAD document and verify the geometry.
-
-This is why later modules explore the Python code, MCP tool definitions, COM and the Solid Edge API.
-
 ## 6. Knowledge checkpoint
-
-Try answering these questions without looking back:
 
 1. What does MCP stand for, and what problem does it solve?
 2. What is the difference between the MCP client and MCP server?
-3. Does the LLM directly create the CAD geometry?
-4. What role does Python play in this Solid Edge MCP implementation?
-5. Why must a user inspect the final model even if a tool reports success?
+3. How can MCP change the way a user interacts with Solid Edge?
+4. Why must a user inspect the final model even if a tool reports success?
 
-**Practical checkpoint:** Explain the journey of the rectangle-and-extrusion request from the user's message to Solid Edge, then back to the LLM.
-
-You are ready for the next module when you can describe the roles of the host, client, server, Python automation and Solid Edge without confusing them.
+**Remember:** MCP provides another way to interact with supported Solid Edge operations. It does not replace Solid Edge, CAD knowledge or engineering judgement.

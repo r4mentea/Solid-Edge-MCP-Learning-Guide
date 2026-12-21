@@ -2,16 +2,16 @@
 
 A practical learning resource for connecting an LLM to Siemens Solid Edge through the Model Context Protocol (MCP).
 
-For beginners, engineering students, engineers, developers and company teams who want to set up, use and understand MCP with Solid Edge.
+For beginners, engineering students, engineers, developers and company teams who want to understand, set up and apply MCP with Solid Edge.
 
 ## Learning pathway
 
 | Stage | Learn | Outcome |
 |---|---|---|
-| 1. Foundations | MCP terminology, architecture and MCP-assisted CAD | Explain how a request reaches Solid Edge |
+| 1. Foundations | What MCP is, why it is useful and how the server works | Understand how a request reaches Solid Edge |
 | 2. Setup and connection | Prepare the environment and connect an LLM client | Establish a working connection |
-| 3. Technical deep dive | Python, MCP tools, COM and Solid Edge API | Understand what happens behind a tool call |
-| 4. Practical exercises | Learn individual CAD features, then build engineering objects | Apply modelling skills to practical designs |
+| 3. Prompt learning | Give clear instructions, refine requests and solve tasks step by step | Communicate design intent effectively |
+| 4. Exercises | Practise CAD features and apply them to assemblies and engineering objects | Use MCP in practical design tasks |
 
 Lessons stay concise and use diagrams and practical checkpoints. Each topic answers: **What am I doing? Why does it matter? What happens behind the scenes?**
 
@@ -19,6 +19,7 @@ Lessons stay concise and use diagrams and practical checkpoints. Each topic answ
 
 ### 1. Foundations
 - [Module 01 — Introduction to MCP](01_Foundations/01_Introduction_to_MCP.md)
+- [Module 02 — How the MCP server works](01_Foundations/02_How_the_MCP_Server_Works.md)
 
 ### 2. Setup and connection
 - [Module 02 — Setup and connection](02_Setup_and_Connection/02_Setup_and_Connection.md)
@@ -29,12 +30,14 @@ Lessons stay concise and use diagrams and practical checkpoints. Each topic answ
 
 These guides cover local setup paths. A local STDIO MCP server is different from a remotely hosted MCP server URL.
 
-### 3. Technical deep dive
-- [Module 03 — How the MCP server works](03_Technical_Deep_Dive/03_How_the_MCP_Server_Works.md)
+### 3. Prompt learning
+- [Introduction to prompting](03_Prompt_Learning/01_Introduction_to_Prompting.md)
+- [Prompting techniques](03_Prompt_Learning/02_Prompting_Techniques.md)
+- [Iterative prompting](03_Prompt_Learning/03_Iterative_Prompting.md)
 
-### 4. Practical exercises
-- [Feature Learning](04_Practical_Exercises/01_Feature_Learning/README.md) — learn one Solid Edge feature at a time.
-- [Engineering Projects](04_Practical_Exercises/02_Engineering_Projects/README.md) — combine features to create useful objects and solve design challenges.
+### 4. Exercises
+- [Feature Learning](04_Exercises/01_Feature_Learning/README.md) — learn one Solid Edge feature at a time.
+- [Assembly Learning](04_Exercises/02_Assembly_learning/README.md) — combine components and understand how parts fit together.
 
 ## Important notes
 
@@ -47,12 +50,12 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 
 ## Repository map
 
-- `01_Foundations/` — MCP concepts and architecture.
+- `01_Foundations/` — MCP concepts, architecture and how the server works.
 - `02_Setup_and_Connection/` — setup module and detailed Claude, ChatGPT and Gemini connection guides.
-- `03_Technical_Deep_Dive/` — how the Python MCP server works.
-- `04_Practical_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
-- `04_Practical_Exercises/02_Engineering_Projects/` — guided object-design challenges.
+- `03_Prompt_Learning/` — how to communicate design intent and refine LLM instructions.
+- `04_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
+- `04_Exercises/02_Assembly_learning/` — assembly and engineering design exercises.
 
 Testing records, errors, known limitations and internal improvement tracking are maintained separately in a private repository.
 
-**Learning principle:** understand the operation, understand why it is needed, then use it to create something useful.
+**Learning principle:** understand the operation, communicate the design intent, then use it to create something useful.

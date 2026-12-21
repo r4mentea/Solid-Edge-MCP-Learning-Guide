@@ -1,4 +1,4 @@
-# Module 03 — How the MCP Server Works
+# Module 02 — How the MCP Server Works
 
 **Goal:** Understand how a chat request becomes a Solid Edge action.
 
