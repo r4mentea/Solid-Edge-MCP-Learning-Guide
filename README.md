@@ -32,8 +32,8 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 
 ### 3. Prompt learning
 - [Prompting: clear instructions and useful techniques](03_Prompt_Learning/01_Prompting_Basics_and_Techniques.md) — learn how to write clear prompts and guide the LLM.
-- [Iterative prompting](03_Prompt_Learning/03_Iterative_Prompting.md) — inspect a result and improve it through focused follow-up prompts.
-- [Think like an engineer](03_Prompt_Learning/04_Engineering_Thinking.md) — ask What–Why–How questions, define requirements, and investigate functionality, standards and relevant Singapore regulations before modelling.
+- [Iterative prompting](03_Prompt_Learning/02_Iterative_Prompting.md) — inspect a result and improve it through focused follow-up prompts.
+- [Think like an engineer](03_Prompt_Learning/03_Engineering_Thinking.md) — ask What–Why–How questions, define requirements, and investigate functionality, standards and relevant Singapore regulations before modelling.
 
 ### 4. Exercises
 - [Exercises summary](04_Exercises/SummaryEx.md) — overview of the learning activities.
