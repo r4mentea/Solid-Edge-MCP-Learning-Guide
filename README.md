@@ -10,7 +10,7 @@ For beginners, engineering students, engineers, developers and company teams who
 |---|---|---|
 | 1. Foundations | What MCP is, why it is useful and how the server works | Understand how a request reaches Solid Edge |
 | 2. Setup and connection | Prepare the environment and connect an LLM client | Establish a working connection |
-| 3. Prompt learning | Give clear instructions, refine requests and solve tasks step by step | Communicate design intent effectively |
+| 3. Prompt learning | Give clear instructions, refine requests and think through engineering decisions | Communicate design intent and plan a workable solution |
 | 4. Exercises | Practise CAD features and apply them to assemblies and engineering objects | Use MCP in practical design tasks |
 
 Lessons stay concise and use diagrams and practical checkpoints. Each topic answers: **What am I doing? Why does it matter? What happens behind the scenes?**
@@ -31,9 +31,9 @@ Lessons stay concise and use diagrams and practical checkpoints. Each topic answ
 These guides cover local setup paths. A local STDIO MCP server is different from a remotely hosted MCP server URL.
 
 ### 3. Prompt learning
-- [Introduction to prompting](03_Prompt_Learning/01_Introduction_to_Prompting.md)
-- [Prompting techniques](03_Prompt_Learning/02_Prompting_Techniques.md)
-- [Iterative prompting](03_Prompt_Learning/03_Iterative_Prompting.md)
+- [Prompting: clear instructions and useful techniques](03_Prompt_Learning/01_Prompting_Basics_and_Techniques.md) — learn how to write clear prompts and guide the LLM.
+- [Iterative prompting](03_Prompt_Learning/03_Iterative_Prompting.md) — inspect a result and improve it through focused follow-up prompts.
+- [Think like an engineer](03_Prompt_Learning/04_Engineering_Thinking.md) — ask What–Why–How questions, define requirements, and investigate functionality, standards and relevant Singapore regulations before modelling.
 
 ### 4. Exercises
 - [Exercises summary](04_Exercises/SummaryEx.md) — overview of the learning activities.
@@ -53,7 +53,7 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 
 - `01_Foundations/` — MCP concepts, architecture and how the server works.
 - `02_Setup_and_Connection/` — setup module and detailed Claude, ChatGPT and Gemini connection guides.
-- `03_Prompt_Learning/` — how to communicate design intent and refine LLM instructions.
+- `03_Prompt_Learning/` — clear prompting, iterative refinement and engineering thinking.
 - `04_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
 - `04_Exercises/02_Assembly_learning/` — assembly and engineering design exercises.
 
