@@ -56,6 +56,7 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 - `03_Prompt_Learning/` — clear prompting, iterative refinement and engineering thinking.
 - `04_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
 - `04_Exercises/02_Assembly_learning/` — assembly and engineering design exercises.
+- `charts/` — all SVG diagrams used throughout the learning lessons.
 
 Testing records, errors, known limitations and internal improvement tracking are maintained separately in a private repository.
 
