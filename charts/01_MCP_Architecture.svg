@@ -1,45 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
-<title id="title">Solid Edge MCP architecture</title><desc id="desc">A user communicates with an AI application, which uses an MCP client to call a local Python MCP server. The server uses Windows COM to communicate with Solid Edge. Results return to the user.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img" aria-labelledby="title desc">
+<title id="title">Solid Edge MCP connection</title>
+<desc id="desc">A clean illustrated connection from the user, through an AI application and local MCP server, to Solid Edge.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F8FF"/><stop offset="1" stop-color="#F7F4FF"/></linearGradient>
-  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7186A8"/></marker>
-  <marker id="back" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8B72C8"/></marker>
-  <style>
-    .h{font:700 23px Arial,sans-serif;fill:#20304A}.s{font:16px Arial,sans-serif;fill:#52627B}.tiny{font:14px Arial,sans-serif;fill:#64748B}.tag{font:700 13px Arial,sans-serif;letter-spacing:1px}
-  </style>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#172A46"/><stop offset="1" stop-color="#243E5C"/></linearGradient>
+ <linearGradient id="cad" x2="1" y2="1"><stop stop-color="#75D6C2"/><stop offset="1" stop-color="#38A99A"/></linearGradient>
+ <marker id="flow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#F7C66A"/></marker>
+ <style>
+ .ey{font:700 15px Arial,sans-serif;letter-spacing:2px;fill:#A9C4D8}.hd{font:700 34px Arial,sans-serif;fill:#F5F8FC}.name{font:700 22px Arial,sans-serif;fill:#F5F8FC}.sub{font:16px Arial,sans-serif;fill:#C2D2DF}.cap{font:700 13px Arial,sans-serif;letter-spacing:1px;fill:#F7C66A}
+ </style>
 </defs>
-<rect width="1400" height="520" rx="28" fill="url(#bg)"/>
-<text x="56" y="58" class="tag" fill="#647AA0">THE CONNECTION</text>
-<text x="56" y="94" class="h" font-size="30">How a request reaches Solid Edge</text>
-<g stroke="#7186A8" stroke-width="4" fill="none" marker-end="url(#arrow)">
-  <path d="M245 252H300"/><path d="M520 252H575"/><path d="M795 252H850"/><path d="M1070 252H1125"/>
+<rect width="1400" height="620" rx="28" fill="url(#paper)"/>
+<circle cx="1290" cy="90" r="150" fill="#31516B" opacity=".35"/><circle cx="90" cy="560" r="170" fill="#31516B" opacity=".25"/>
+<text x="64" y="66" class="ey">FOUNDATION 01</text>
+<text x="64" y="112" class="hd">One request. Four connected parts.</text>
+<text x="64" y="145" class="sub">The AI asks for an action. Your local server passes it to Solid Edge.</text>
+
+<!-- flow line -->
+<path d="M180 310H1220" fill="none" stroke="#F7C66A" stroke-width="5" stroke-linecap="round" marker-end="url(#flow)"/>
+<g fill="#F7C66A"><circle cx="180" cy="310" r="8"/><circle cx="485" cy="310" r="8"/><circle cx="790" cy="310" r="8"/><circle cx="1095" cy="310" r="8"/></g>
+
+<!-- user -->
+<g transform="translate(180 275)">
+ <circle cx="0" cy="-60" r="48" fill="#F2B76D"/>
+ <circle cx="0" cy="-73" r="16" fill="#6D4B3A"/><path d="M-27 -35Q0 -65 27 -35V-20H-27Z" fill="#FFF0D6"/>
+ <rect x="-95" y="40" width="190" height="100" rx="18" fill="#304F6A" stroke="#5E819A" stroke-width="2"/>
+ <text x="0" y="78" text-anchor="middle" class="name">You</text><text x="0" y="106" text-anchor="middle" class="sub">Describe the task</text>
 </g>
-<g>
-  <rect x="55" y="170" width="190" height="165" rx="22" fill="#E6F0FF" stroke="#A9C7F2" stroke-width="2"/>
-  <circle cx="150" cy="213" r="23" fill="#6D9FE6"/><circle cx="150" cy="206" r="8" fill="#fff"/><path d="M132 231Q150 212 168 231" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-  <text x="150" y="275" text-anchor="middle" class="h">You</text><text x="150" y="301" text-anchor="middle" class="s">Describe the task</text>
+
+<!-- AI -->
+<g transform="translate(485 275)">
+ <circle cx="0" cy="-60" r="48" fill="#A996F2"/>
+ <path d="M-24 -67Q-24 -91 0 -91Q24 -91 24 -67V-43Q24 -27 0 -27Q-24 -27 -24 -43Z" fill="#F7F4FF"/>
+ <circle cx="-10" cy="-62" r="4" fill="#7965C8"/><circle cx="10" cy="-62" r="4" fill="#7965C8"/><path d="M-10 -46Q0 -39 10 -46" fill="none" stroke="#7965C8" stroke-width="3" stroke-linecap="round"/>
+ <rect x="-110" y="40" width="220" height="100" rx="18" fill="#304F6A" stroke="#9E8BE8" stroke-width="2"/>
+ <text x="0" y="78" text-anchor="middle" class="name">AI application</text><text x="0" y="106" text-anchor="middle" class="sub">Understands and selects tools</text>
 </g>
-<g>
-  <rect x="300" y="170" width="220" height="165" rx="22" fill="#EEEAFE" stroke="#C2B5F1" stroke-width="2"/>
-  <rect x="365" y="192" width="90" height="42" rx="12" fill="#8C78D5"/><text x="410" y="219" text-anchor="middle" font="700 16px Arial" fill="#fff">AI</text>
-  <text x="410" y="275" text-anchor="middle" class="h">AI application</text><text x="410" y="301" text-anchor="middle" class="s">LLM + MCP client</text>
+
+<!-- MCP server -->
+<g transform="translate(790 275)">
+ <rect x="-48" y="-108" width="96" height="96" rx="18" fill="#6BC6A5"/>
+ <rect x="-27" y="-87" width="54" height="12" rx="6" fill="#174E48"/><rect x="-27" y="-63" width="54" height="12" rx="6" fill="#174E48"/><rect x="-27" y="-39" width="54" height="12" rx="6" fill="#174E48"/>
+ <circle cx="17" cy="-81" r="4" fill="#F7C66A"/><circle cx="17" cy="-57" r="4" fill="#F7C66A"/>
+ <rect x="-110" y="40" width="220" height="100" rx="18" fill="#304F6A" stroke="#6BC6A5" stroke-width="2"/>
+ <text x="0" y="78" text-anchor="middle" class="name">MCP server</text><text x="0" y="106" text-anchor="middle" class="sub">Runs the CAD tool</text>
 </g>
-<g>
-  <rect x="575" y="170" width="220" height="165" rx="22" fill="#E6F6EF" stroke="#9ED9BE" stroke-width="2"/>
-  <rect x="635" y="194" width="100" height="38" rx="10" fill="#4DA982"/><text x="685" y="219" text-anchor="middle" font="700 15px Arial" fill="#fff">PYTHON</text>
-  <text x="685" y="275" text-anchor="middle" class="h">MCP server</text><text x="685" y="301" text-anchor="middle" class="s">Provides CAD tools</text>
+
+<!-- Solid Edge -->
+<g transform="translate(1095 275)">
+ <circle cx="0" cy="-60" r="52" fill="#F0C56C"/>
+ <path d="M-29 -22L-29 -69L0 -88L29 -69L29 -22L0 -5Z" fill="url(#cad)" stroke="#174E48" stroke-width="3"/>
+ <path d="M-29 -69L0 -50L29 -69M0 -50V-5" fill="none" stroke="#174E48" stroke-width="3"/>
+ <rect x="-110" y="40" width="220" height="100" rx="18" fill="#304F6A" stroke="#F0C56C" stroke-width="2"/>
+ <text x="0" y="78" text-anchor="middle" class="name">Solid Edge</text><text x="0" y="106" text-anchor="middle" class="sub">Performs the CAD action</text>
 </g>
-<g>
-  <rect x="850" y="170" width="220" height="165" rx="22" fill="#FFF2DF" stroke="#F0C98D" stroke-width="2"/>
-  <rect x="915" y="194" width="90" height="38" rx="10" fill="#E6A84E"/><text x="960" y="219" text-anchor="middle" font="700 15px Arial" fill="#fff">COM</text>
-  <text x="960" y="275" text-anchor="middle" class="h">Windows bridge</text><text x="960" y="301" text-anchor="middle" class="s">COM / pywin32</text>
-</g>
-<g>
-  <rect x="1125" y="170" width="220" height="165" rx="22" fill="#E3F3F4" stroke="#9CCFD2" stroke-width="2"/>
-  <rect x="1188" y="194" width="94" height="38" rx="10" fill="#4D9FA5"/><text x="1235" y="219" text-anchor="middle" font="700 14px Arial" fill="#fff">CAD API</text>
-  <text x="1235" y="275" text-anchor="middle" class="h">Solid Edge</text><text x="1235" y="301" text-anchor="middle" class="s">Creates / reads model</text>
-</g>
-<path d="M1235 365V415H410V365" fill="none" stroke="#8B72C8" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#back)"/>
-<rect x="665" y="393" width="320" height="42" rx="21" fill="#F0EBFF"/><text x="825" y="420" text-anchor="middle" class="s" fill="#715CB0">Tool result returns to the AI</text>
-<text x="56" y="478" class="tiny">The LLM requests tools. The server runs the automation. Solid Edge performs the CAD operation.</text>
+
+<path d="M1095 470V510H485V470" fill="none" stroke="#A996F2" stroke-width="3" stroke-dasharray="9 9"/>
+<text x="790" y="548" text-anchor="middle" class="cap">THE RESULT RETURNS TO THE AI</text>
+<text x="64" y="590" class="sub">The MCP server runs locally on your computer.</text>
 </svg>
