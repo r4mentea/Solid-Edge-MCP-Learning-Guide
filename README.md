@@ -36,8 +36,9 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 - [Iterative prompting](03_Prompt_Learning/03_Iterative_Prompting.md)
 
 ### 4. Exercises
-- [Feature Learning summary](04_Exercises/01_Feature_Learning/Summary.md) — learn one Solid Edge feature at a time.
-- [Assembly Learning summary](04_Exercises/02_Assembly_learning/Summary.md) — combine components and understand how parts fit together.
+- [Exercises summary](04_Exercises/SummaryEx.md) — overview of the learning activities.
+- [Feature Learning summary](04_Exercises/01_Feature_Learning/SummaryFL.md) — learn one Solid Edge feature at a time.
+- [Assembly Learning summary](04_Exercises/02_Assembly_learning/SummaryAL.md) — combine components and understand how parts fit together.
 
 ## Important notes
 
