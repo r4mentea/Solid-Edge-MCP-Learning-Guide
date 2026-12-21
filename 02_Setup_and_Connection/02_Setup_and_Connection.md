@@ -22,7 +22,7 @@ For company computers, follow IT and cybersecurity requirements. Do not bypass s
 |---|---|
 | Python | Runs the MCP server's automation code. |
 | Git | Downloads the MCP server project. |
-| VS Code | Lets you view project files and configuration. |
+| PowerShell | Recommended terminal for running setup commands. |
 | uv | Sets up the Python environment and installs project packages. |
 | LLM application | Provides the chat interface and MCP client. |
 | Solid Edge | Performs the actual CAD operations. |
@@ -31,9 +31,11 @@ For company computers, follow IT and cybersecurity requirements. Do not bypass s
 
 ## 3. Setup process
 
+Use **PowerShell as the primary terminal** for the commands in these guides. Command Prompt and the VS Code integrated terminal can also work, but some commands use different syntax in Command Prompt. VS Code is optional; another text editor can be used to view or edit configuration files.
+
 ```mermaid
 flowchart TD
-    A["1. Check requirements"] --> B["2. Install Python, Git, VS Code and uv"]
+    A["1. Check requirements"] --> B["2. Install Python, Git and uv"]
     B --> C["3. Download the Solid Edge MCP project"]
     C --> D["4. Install project packages with uv"]
     D --> E["5. Configure your LLM application"]
