@@ -314,7 +314,46 @@ After the read-only test succeeds, try these prompts one at a time:
 
 Inspect Solid Edge after every CAD action. A successful tool response does not automatically prove that the resulting geometry is correct.
 
-## 9. Common setup problems
+## 9. Expected results — are you on the right track?
+
+Use this checklist as you work through the guide. If your result is different, stop at that step and troubleshoot before continuing.
+
+| Stage | What you should see |
+|---|---|
+| Software installed | py -3.11 --version, git --version and uv --version each display a version number. |
+| Project downloaded | A SolidEdge-MCP folder exists inside your GitHub folder and contains the project files. |
+| Python environment ready | uv sync --all-extras finishes without an error, and uv run python --version reports Python 3.11. |
+| MCP configuration saved | The client configuration contains a solidedge entry, with the correct uv.exe and project folder paths. |
+| MCP server connected | Your LLM application shows solidedge as running or connected, and its MCP tools are listed. |
+| Solid Edge test passed | The LLM can report the version/build of the already-open Solid Edge instance without changing a document. The result matches Help → About in Solid Edge. |
+
+**Important:** Seeing the MCP tools listed confirms that the client can discover the tools. The read-only test in Step 8 is still needed to check communication with Solid Edge.
+
+## 10. Common errors and how to fix them
+
+| Problem | Why it may happen | How to fix it |
+|---|---|---|
+| py is not recognised | Python or the Python launcher is not on PATH. | Reinstall Python 3.11 with the Python launcher enabled, or ask IT to install it. Open a new PowerShell window and retry py -3.11 --version. |
+| git is not recognised | Git is not installed or PowerShell has not refreshed PATH. | Install Git, close and reopen PowerShell, then retry git --version. |
+| uv is not recognised | uv is not installed or its folder is not on PATH. | Reopen PowerShell. Run where.exe uv. If no path appears, follow uv's Windows installation instructions or ask IT for an approved installation. |
+| git clone says the folder already exists | The repository was already downloaded. | Do not clone it again. Run cd "$HOME\GitHub\SolidEdge-MCP" to enter the existing folder. |
+| uv sync --all-extras fails | Python version, internet access, package download or dependency issue. | Check py -3.11 --version, confirm you are in the SolidEdge-MCP folder, then retry. If the error mentions network access or permissions, ask IT; do not bypass company controls. Keep the full error message. |
+| The manual server command fails | uv cannot find the project or a required package failed to install. | Check the folder path and rerun uv sync --all-extras from the project folder. If it still fails, keep the full error output. |
+| ChatGPT does not show solidedge | The server entry may be missing, or the app may not have reloaded its configuration. | Check the MCP server settings or config file. Confirm the command is uv, the project path is correct, and each argument is entered separately. Save and restart ChatGPT Desktop. |
+| ChatGPT shows a launch error | ChatGPT may not find uv or the project folder. | Run where.exe uv in PowerShell. If needed, use the full path to uv.exe as the command. Check that the project folder exists and the arguments are in the correct order. |
+| The config file does not work | The TOML syntax or path may be incorrect. | Check the section name, quotation marks, brackets and commas. Keep existing entries. Use forward slashes in the project path, save, then restart ChatGPT Desktop. |
+| Tools are listed but the Solid Edge test fails | The MCP client can see the tools, but Solid Edge communication may not be ready. | Open Solid Edge manually, wait until it is ready, then retry the read-only test. Check the exact tool error. |
+| Software installation is blocked | Company device policy may restrict installation or downloads. | Contact IT for an approved installation method. Do not bypass company security controls. |
+
+If the server still fails, run this from PowerShell:
+
+```powershell
+uv --directory "$HOME\GitHub\SolidEdge-MCP" run solidedge-mcp
+```
+
+If it starts and remains running, stop it with **Ctrl+C**. If it fails, save the complete error message. This helps identify whether the issue is with the server environment or the ChatGPT configuration.
+
+## 11. Keep your files organised
 
 | Problem | What to check |
 |---|---|
@@ -337,7 +376,7 @@ uv --directory "$HOME\GitHub\SolidEdge-MCP" run solidedge-mcp
 
 A startup banner followed by a process that remains running and waits for input indicates that the server started. Press **Ctrl+C** to stop it. Keep the complete error message if it fails.
 
-## 10. Keep your files organised
+## 12. Keep your files organised
 
 Keep the upstream MCP server separate from your own test files. For example:
 
@@ -352,7 +391,7 @@ C:\Users\YourWindowsUsername\GitHub\
 
 This helps avoid accidentally saving test parts or drafts inside the upstream server folder. Only use CAD files and company data in systems approved by your organisation.
 
-## 11. References
+## 13. References
 
 - ChatGPT desktop app: https://chatgpt.com/
 - OpenAI MCP documentation referenced by the supplied setup material: https://learn.chatgpt.com/docs/extend/mcp
