@@ -6,7 +6,7 @@ You do not need to understand every Python file. Just learn the main flow.
 
 ## 1. The flow
 
-![Request journey: from chat message to CAD result](02_Request_to_CAD_Action.svg)
+![Request journey: from chat message to CAD result](../charts/02_Request_to_CAD_Action.svg)
 
 ## 2. What is an MCP tool?
 
