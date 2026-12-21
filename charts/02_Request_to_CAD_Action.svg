@@ -8,7 +8,6 @@
  </style>
 </defs>
 <rect width="1400" height="600" rx="28" fill="url(#bg)"/>
-<text x="60" y="62" class="ey">FOUNDATION 01 · THE JOURNEY</text>
 <text x="60" y="108" class="title">Imagine asking for a simple block</text>
 <g stroke="#D7A48B" stroke-width="3" fill="none" stroke-linecap="round"><path d="M345 280H390"/><path d="M690 280H735"/><path d="M1035 280H1080"/></g>
 <g fill="#D7A48B"><path d="M379 271L392 280L379 289Z"/><path d="M724 271L737 280L724 289Z"/><path d="M1069 271L1082 280L1069 289Z"/></g>
