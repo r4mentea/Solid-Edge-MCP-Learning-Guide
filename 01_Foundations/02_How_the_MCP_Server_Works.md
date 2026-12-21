@@ -6,15 +6,7 @@ You do not need to understand every Python file. Just learn the main flow.
 
 ## 1. The flow
 
-```mermaid
-flowchart TD
-    A["You ask the LLM"] --> B["LLM selects an MCP tool"]
-    B --> C["Python MCP server"]
-    C --> D["Python automation code"]
-    D --> E["Windows COM"]
-    E --> F["Solid Edge performs the action"]
-    F --> G["Result returns to the LLM"]
-```
+![Request journey: from chat message to CAD result](02_Request_to_CAD_Action.svg)
 
 ## 2. What is an MCP tool?
 
