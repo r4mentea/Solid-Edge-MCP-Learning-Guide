@@ -87,7 +87,7 @@ Close and reopen PowerShell, then enter:
 git --version
 ```
 
-A Git version should appear.
+You should see a Git version number.
 
 ### 3.3 Optional: Install Visual Studio Code
 
@@ -122,7 +122,7 @@ Close and reopen PowerShell, then check:
 uv --version
 ```
 
-A uv version should appear. If the command is not recognised, reopen PowerShell and check that uv's installation directory is included in PATH.
+You should see a uv version number. If the command is not recognised, reopen PowerShell and check that uv's installation directory is included in PATH.
 
 ### 3.5 Install Node.js
 
@@ -174,7 +174,7 @@ When it finishes, enter:
 cd "$HOME\GitHub\SolidEdge-MCP"
 ```
 
-You are now inside the local MCP project folder. If you have already cloned the repository, do not clone it again; navigate into the existing folder.
+You are now inside the local MCP project folder. **You should see the SolidEdge-MCP project files when you list the folder contents.** If you have already cloned the repository, do not clone it again; navigate into the existing folder.
 
 ### 4.3 (Optional) View the project files
 
@@ -205,7 +205,7 @@ uv sync --all-extras
 
 This reads the project's dependency files, creates a local virtual environment (normally in a folder named .venv), and installs the Python packages required by the project.
 
-Wait for the command to finish. The first installation may take a little time. Do not manually create a .venv folder first; let uv manage it.
+Wait for the command to finish. The first installation may take a little time. Do not manually create a .venv folder first; let uv manage it. **When it completes successfully, PowerShell returns to the prompt without showing an error.**
 
 ### 5.3 Check that the environment works
 
@@ -215,7 +215,7 @@ Enter:
 uv run python --version
 ```
 
-Confirm that it reports Python 3.11.
+**You should see Python 3.11 followed by its version number.**
 
 You can also check that the project's tests are discoverable:
 
@@ -295,7 +295,7 @@ Replace YOUR_NAME with your Windows username.
 - If the file already contains settings, keep them and add mcpServers alongside them.
 - If Gemini CLI cannot find uv, run where.exe uv and use the full path to uv.exe as the command value.
 
-Save the file.
+Save the file. **The configuration should now contain a `solidedge` entry with the correct local paths.**
 
 ## 7. Start Gemini CLI and check the connection
 
@@ -313,7 +313,7 @@ gemini
 ```
 
 4. Press Enter.
-5. Check that solidedge appears and its tools are listed.
+5. Check that solidedge appears and its tools are listed. **You should see `solidedge` and its available tools in the MCP list.**
 
 If the server appears as disconnected, check whether Gemini CLI considers your current working folder trusted. Gemini CLI only starts local STDIO servers from trusted folders. Only trust a folder if you have reviewed its contents and are comfortable running its code. In the Gemini CLI session, use:
 
@@ -343,7 +343,7 @@ Report the Solid Edge version and build. Do not modify any documents.
 ```
 
 4. If the application asks permission to use an MCP tool, choose **Allow once** while learning.
-5. Verify the reported version yourself in Solid Edge using **Help → About**.
+5. Verify the reported version yourself in Solid Edge using **Help → About**. **The version and build reported by the LLM should match the details shown in Solid Edge.**
 
 After the read-only test succeeds, try these prompts one at a time:
 
@@ -354,22 +354,7 @@ After the read-only test succeeds, try these prompts one at a time:
 
 Inspect Solid Edge after every CAD action. A successful tool response does not automatically prove that the resulting geometry is correct.
 
-## 9. Expected results — are you on the right track?
-
-Use this checklist as you work through the guide. If your result is different, stop at that step and troubleshoot before continuing.
-
-| Stage | What you should see |
-|---|---|
-| Software installed | py -3.11 --version, git --version and uv --version each display a version number. |
-| Project downloaded | A SolidEdge-MCP folder exists inside your GitHub folder and contains the project files. |
-| Python environment ready | uv sync --all-extras finishes without an error, and uv run python --version reports Python 3.11. |
-| MCP configuration saved | The client configuration contains a solidedge entry, with the correct uv.exe and project folder paths. |
-| MCP server connected | Your LLM application shows solidedge as running or connected, and its MCP tools are listed. |
-| Solid Edge test passed | The LLM can report the version/build of the already-open Solid Edge instance without changing a document. The result matches Help → About in Solid Edge. |
-
-**Important:** Seeing the MCP tools listed confirms that the client can discover the tools. The read-only test in Step 8 is still needed to check communication with Solid Edge.
-
-## 10. Common errors and how to fix them
+## 9. Common errors and how to fix them
 
 | Problem | Why it may happen | How to fix it |
 |---|---|---|
@@ -394,7 +379,7 @@ uv --directory "$HOME\GitHub\SolidEdge-MCP" run solidedge-mcp
 
 If it starts and remains running, stop it with **Ctrl+C**. If it fails, save the complete error message. This helps identify whether the issue is with the server environment or Gemini configuration.
 
-## 11. Keep your files organised
+## 10. Keep your files organised
 
 Keep the upstream MCP server separate from your own test files. For example:
 
@@ -409,7 +394,7 @@ C:\Users\YourWindowsUsername\GitHub\
 
 This helps avoid accidentally saving test parts or drafts inside the upstream server folder. Only use CAD files and company data in systems approved by your organisation.
 
-## 12. References
+## 11. References
 
 - Gemini CLI: https://github.com/google-gemini/gemini-cli
 - Node.js: https://nodejs.org/
