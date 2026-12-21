@@ -4,9 +4,11 @@
 
 You do not need to understand every Python file. Just learn the main flow.
 
-## 1. The flow
+## 1. Inside the server
 
-![Request journey: from chat message to CAD result](../charts/02_Request_to_CAD_Action.svg)
+Instead of repeating the full connection journey from Module 01, this view looks inside the Python server and shows what its main parts do.
+
+![Inside the Solid Edge MCP server: tool functions, registration, COM worker and connection layer](../charts/03_Inside_the_MCP_Server.svg)
 
 ## 2. What is an MCP tool?
 
