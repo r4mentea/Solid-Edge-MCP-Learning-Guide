@@ -49,7 +49,7 @@ MCP can help users:
 
 The illustration below shows the main components and how they connect.
 
-![MCP architecture: from user request to Solid Edge](01_MCP_Architecture.svg)
+![MCP architecture: from user request to Solid Edge](../charts/01_MCP_Architecture.svg)
 
 ### What each component does
 
@@ -71,7 +71,7 @@ Imagine asking:
 
 This is a simplified example. The exact tools and number of calls depend on the server's available capabilities and the LLM's plan.
 
-![Request journey: from chat message to CAD result](02_Request_to_CAD_Action.svg)
+![Request journey: from chat message to CAD result](../charts/02_Request_to_CAD_Action.svg)
 
 The LLM may need several tool calls—for example, to create a sketch, add geometry, close the sketch and create an extrusion. A successful tool response is not proof that the final model is correct. Inspect the geometry in Solid Edge.
 
