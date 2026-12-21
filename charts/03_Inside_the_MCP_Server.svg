@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">Inside the Solid Edge MCP server</title>
+<desc id="desc">An exploded view of the server's internal building blocks: server entry point, registered tool functions, registry and COM worker, connection layer, and Solid Edge API.</desc>
+<defs>
+ <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F3F7FF"/><stop offset="1" stop-color="#F7F4FC"/></linearGradient>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E5F5EE"/><stop offset="1" stop-color="#D8EEE5"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#34445C" flood-opacity=".10"/></filter>
+ <style>
+ .eyebrow{font:700 14px Arial,sans-serif;letter-spacing:1.5px;fill:#6B7D99}
+ .title{font:700 32px Arial,sans-serif;fill:#20304A}
+ .label{font:700 21px Arial,sans-serif;fill:#20304A}
+ .desc{font:16px Arial,sans-serif;fill:#52627B}
+ .mono{font:15px 'Courier New',monospace;fill:#455A78}
+ .small{font:14px Arial,sans-serif;fill:#6B7D99}
+ </style>
+</defs>
+<rect width="1400" height="760" rx="30" fill="url(#canvas)"/>
+<text x="60" y="58" class="eyebrow">INSIDE THE SERVER</text>
+<text x="60" y="102" class="title">What happens inside the Python MCP server?</text>
+<text x="60" y="134" class="desc">Think of the server as a small team of parts, each with a different responsibility.</text>
+
+<!-- central server container -->
+<rect x="420" y="175" width="560" height="490" rx="28" fill="#FFFFFF" stroke="#C8D7E8" stroke-width="2" filter="url(#shadow)"/>
+<rect x="420" y="175" width="560" height="72" rx="28" fill="#E9F0FC"/>
+<path d="M420 219V247H980V219" fill="#E9F0FC"/>
+<circle cx="462" cy="211" r="10" fill="#7A9BD1"/><circle cx="493" cy="211" r="10" fill="#A7B8D5"/><circle cx="524" cy="211" r="10" fill="#C5D0E1"/>
+<text x="565" y="219" class="label">Python MCP server</text>
+
+<!-- stacked internal modules -->
+<rect x="475" y="275" width="450" height="76" rx="17" fill="#EEEAFE" stroke="#C8BDF0" stroke-width="2"/>
+<circle cx="515" cy="313" r="19" fill="#8C78D5"/><text x="515" y="319" text-anchor="middle" font="700 16px Arial" fill="#fff">1</text>
+<text x="550" y="306" class="label">Tool functions</text><text x="550" y="331" class="desc">What the LLM can ask the server to do</text>
+
+<path d="M700 351V370" stroke="#8A9AB2" stroke-width="3" stroke-linecap="round"/>
+<path d="M692 363L700 373L708 363" fill="none" stroke="#8A9AB2" stroke-width="3" stroke-linecap="round"/>
+
+<rect x="475" y="380" width="450" height="76" rx="17" fill="#E7F4FF" stroke="#B3D5F0" stroke-width="2"/>
+<circle cx="515" cy="418" r="19" fill="#5797C9"/><text x="515" y="424" text-anchor="middle" font="700 16px Arial" fill="#fff">2</text>
+<text x="550" y="411" class="label">Tool registration</text><text x="550" y="436" class="desc">Makes functions available through MCP</text>
+
+<path d="M700 456V475" stroke="#8A9AB2" stroke-width="3" stroke-linecap="round"/>
+<path d="M692 468L700 478L708 468" fill="none" stroke="#8A9AB2" stroke-width="3" stroke-linecap="round"/>
+
+<rect x="475" y="485" width="450" height="76" rx="17" fill="#FFF2DF" stroke="#F0D09C" stroke-width="2"/>
+<circle cx="515" cy="523" r="19" fill="#D99B43"/><text x="515" y="529" text-anchor="middle" font="700 16px Arial" fill="#fff">3</text>
+<text x="550" y="516" class="label">COM worker</text><text x="550" y="541" class="desc">Runs Solid Edge automation safely on its thread</text>
+
+<path d="M700 561V580" stroke="#8A9AB2" stroke-width="3" stroke-linecap="round"/>
+<path d="M692 573L700 583L708 573" fill="none" stroke="#8A9AB2" stroke-width="3" stroke-linecap="round"/>
+
+<rect x="475" y="590" width="450" height="48" rx="14" fill="url(#core)" stroke="#A7D8BF" stroke-width="2"/>
+<text x="700" y="620" text-anchor="middle" font="700 18px Arial" fill="#286B50">Connection layer · COM / pywin32</text>
+
+<!-- left source file notes -->
+<rect x="60" y="205" width="300" height="115" rx="18" fill="#FFFFFF" stroke="#D8E0EC" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="86" y="242" class="eyebrow">ENTRY POINT</text>
+<text x="86" y="275" class="label">server.py</text>
+<text x="86" y="300" class="desc">Starts and configures the MCP server.</text>
+<path d="M360 263H420" stroke="#9BAAC0" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+<rect x="60" y="385" width="300" height="125" rx="18" fill="#FFFFFF" stroke="#D8E0EC" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="86" y="422" class="eyebrow">EXAMPLE TOOL</text>
+<text x="86" y="455" class="label">tools/sketching.py</text>
+<text x="86" y="480" class="desc">Contains sketch-related tool functions.</text>
+<path d="M360 445H420" stroke="#9BAAC0" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+<!-- right source file notes -->
+<rect x="1040" y="285" width="300" height="125" rx="18" fill="#FFFFFF" stroke="#D8E0EC" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1066" y="322" class="eyebrow">TOOL SETUP</text>
+<text x="1066" y="355" class="label">tools/_registry.py</text>
+<text x="1066" y="380" class="desc">Registers tools and prepares calls.</text>
+<path d="M980 350H1040" stroke="#9BAAC0" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+<rect x="1040" y="475" width="300" height="125" rx="18" fill="#FFFFFF" stroke="#D8E0EC" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1066" y="512" class="eyebrow">SOLID EDGE CONNECTION</text>
+<text x="1066" y="545" class="label">backends/connection.py</text>
+<text x="1066" y="570" class="desc">Connects Python to the Solid Edge session.</text>
+<path d="M980 535H1040" stroke="#9BAAC0" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+<!-- output -->
+<rect x="510" y="690" width="380" height="48" rx="24" fill="#DDF1E8" stroke="#A7D8BF" stroke-width="1.5"/>
+<text x="700" y="720" text-anchor="middle" font="700 18px Arial" fill="#286B50">Solid Edge API performs the CAD action</text>
+<path d="M700 638V688" stroke="#4DA982" stroke-width="3" stroke-linecap="round"/>
+<path d="M692 679L700 689L708 679" fill="none" stroke="#4DA982" stroke-width="3" stroke-linecap="round"/>
+</svg>
