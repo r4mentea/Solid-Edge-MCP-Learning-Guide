@@ -54,26 +54,15 @@ The detailed instructions and configuration differ by LLM application. Use the m
 
 These guides use the local Solid Edge MCP server over STDIO. Gemini CLI is not the same as the Gemini website. Check that your chosen client and account support the required MCP connection method.
 
-## 5. Check that it works
-
-Use these checkpoints to confirm that each stage is progressing as expected:
-
-| Stage | Expected result |
-|---|---|
-| Install tools | Python, Git and uv commands display version numbers. |
-| Download project | The SolidEdge-MCP folder and project files are present. |
-| Prepare environment | uv sync completes and uv run python --version reports Python 3.11. |
-| Configure the client | The solidedge server entry uses the correct command and local project path. |
-| Connect | The LLM client shows solidedge as running/connected and lists its tools. |
-| Test Solid Edge | The LLM reports the version/build of the already-open Solid Edge instance without modifying a document. |
+## 5. Confirm the connection
 
 After following your chosen guide:
 
 1. Open Solid Edge manually.
 2. Restart your LLM application.
-3. Check that the `solidedge` MCP server is shown as connected and its tools are available.
-4. Ask the LLM to connect to the existing Solid Edge instance and report its version and build. Tell it not to modify any documents.
-5. Confirm the version in Solid Edge using **Help → About**.
+3. Check that the `solidedge` MCP server is shown as connected and its tools are available. **You should see the server listed as running/connected, with its tools available.**
+4. Ask the LLM to connect to the existing Solid Edge instance and report its version and build. Tell it not to modify any documents. **You should receive the version/build details.**
+5. Confirm the version in Solid Edge using **Help → About**. The reported version should match.
 
 Do not begin with a valuable or company-critical CAD file. Use a test document and inspect Solid Edge after every modelling operation.
 
