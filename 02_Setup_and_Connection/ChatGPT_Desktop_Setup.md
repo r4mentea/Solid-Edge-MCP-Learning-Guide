@@ -287,7 +287,7 @@ Replace YOUR_NAME with your Windows username. Keep any existing server entries. 
 ```
 
 4. Press Enter.
-5. Check that solidedge appears as connected and its tools are listed.
+5. Check that solidedge appears as connected and its tools are listed. **You should see the `solidedge` server marked as connected, with its available tools listed.**
 
 A restart is important because the LLM application needs to reload its MCP configuration and launch the local server.
 
