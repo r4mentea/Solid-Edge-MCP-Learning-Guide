@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc">
+<title id="title">From chat request to CAD action</title><desc id="desc">Five steps: describe the task, choose a tool, run Python automation, Solid Edge performs the action, and the result is returned for inspection.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5F9FF"/><stop offset="1" stop-color="#F4F8F3"/></linearGradient>
+ <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8293AD"/></marker>
+ <style>.head{font:700 25px Arial,sans-serif;fill:#20304A}.body{font:16px Arial,sans-serif;fill:#52627B}.num{font:700 17px Arial,sans-serif;fill:#fff}.foot{font:14px Arial,sans-serif;fill:#64748B}</style>
+</defs>
+<rect width="1400" height="560" rx="28" fill="url(#bg)"/>
+<text x="56" y="60" font="700 14px Arial" letter-spacing="1.5" fill="#647AA0">THE REQUEST JOURNEY</text>
+<text x="56" y="100" class="head" font-size="31">From a chat message to a CAD result</text>
+<g stroke="#8293AD" stroke-width="4" fill="none" marker-end="url(#arr)">
+ <path d="M270 270H315"/><path d="M525 270H570"/><path d="M780 270H825"/><path d="M1035 270H1080"/>
+</g>
+<g>
+ <rect x="55" y="170" width="215" height="205" rx="22" fill="#E6F0FF" stroke="#A9C7F2" stroke-width="2"/>
+ <circle cx="91" cy="207" r="19" fill="#6D9FE6"/><text x="91" y="213" text-anchor="middle" class="num">1</text>
+ <path d="M125 205h92M125 220h70" stroke="#6D9FE6" stroke-width="7" stroke-linecap="round"/>
+ <text x="78" y="278" class="head">Describe</text><text x="78" y="308" class="body">Tell the LLM what</text><text x="78" y="332" class="body">you want to create.</text>
+</g>
+<g>
+ <rect x="310" y="170" width="215" height="205" rx="22" fill="#EEEAFE" stroke="#C2B5F1" stroke-width="2"/>
+ <circle cx="346" cy="207" r="19" fill="#8C78D5"/><text x="346" y="213" text-anchor="middle" class="num">2</text>
+ <rect x="383" y="192" width="95" height="34" rx="10" fill="#8C78D5"/><text x="430" y="215" text-anchor="middle" font="700 14px Arial" fill="#fff">MCP TOOL</text>
+ <text x="333" y="278" class="head">Select</text><text x="333" y="308" class="body">The LLM chooses an</text><text x="333" y="332" class="body">available MCP tool.</text>
+</g>
+<g>
+ <rect x="565" y="170" width="215" height="205" rx="22" fill="#E6F6EF" stroke="#9ED9BE" stroke-width="2"/>
+ <circle cx="601" cy="207" r="19" fill="#4DA982"/><text x="601" y="213" text-anchor="middle" class="num">3</text>
+ <rect x="645" y="192" width="95" height="34" rx="10" fill="#4DA982"/><text x="692" y="215" text-anchor="middle" font="700 14px Arial" fill="#fff">PYTHON</text>
+ <text x="588" y="278" class="head">Run</text><text x="588" y="308" class="body">The server runs its</text><text x="588" y="332" class="body">automation function.</text>
+</g>
+<g>
+ <rect x="820" y="170" width="215" height="205" rx="22" fill="#FFF2DF" stroke="#F0C98D" stroke-width="2"/>
+ <circle cx="856" cy="207" r="19" fill="#E6A84E"/><text x="856" y="213" text-anchor="middle" class="num">4</text>
+ <rect x="900" y="192" width="95" height="34" rx="10" fill="#E6A84E"/><text x="947" y="215" text-anchor="middle" font="700 14px Arial" fill="#fff">COM API</text>
+ <text x="843" y="278" class="head">Create</text><text x="843" y="308" class="body">Solid Edge carries out</text><text x="843" y="332" class="body">the supported action.</text>
+</g>
+<g>
+ <rect x="1075" y="170" width="270" height="205" rx="22" fill="#E3F3F4" stroke="#9CCFD2" stroke-width="2"/>
+ <circle cx="1111" cy="207" r="19" fill="#4D9FA5"/><text x="1111" y="213" text-anchor="middle" class="num">5</text>
+ <path d="M1160 198l12 12 24-25" fill="none" stroke="#4D9FA5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="1098" y="278" class="head">Review</text><text x="1098" y="308" class="body">The result returns to the</text><text x="1098" y="332" class="body">LLM. Inspect the model.</text>
+</g>
+<rect x="55" y="420" width="1290" height="82" rx="18" fill="#FFF0E9" stroke="#F0C0A9" stroke-width="1.5"/>
+<circle cx="91" cy="461" r="17" fill="#D77B56"/><text x="91" y="467" text-anchor="middle" class="num">!</text>
+<text x="124" y="454" font="700 18px Arial" fill="#8B4A32">Important: a successful tool response does not guarantee a correct model.</text>
+<text x="124" y="480" class="body">Check dimensions, geometry and design intent in Solid Edge.</text>
+<text x="56" y="535" class="foot">The exact number of tool calls depends on the task and the server's available capabilities.</text>
+</svg>
