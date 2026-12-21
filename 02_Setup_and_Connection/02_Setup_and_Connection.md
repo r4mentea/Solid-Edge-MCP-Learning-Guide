@@ -7,10 +7,12 @@ Follow the short overview here, then open the setup guide for your chosen LLM cl
 ## 1. What you need
 
 - Windows computer.
-- Siemens Solid Edge installed and working.
+- Designcenter Solid Edge 2025 or later installed and working (including 2025, 2026 and 2027).
 - An approved LLM application that supports local MCP servers.
 - Permission to install software and run local MCP servers.
 - Internet access to download the required tools and MCP project.
+
+**Version compatibility:** The Solid Edge MCP server is compatible with Designcenter Solid Edge 2025 onwards, including Designcenter Solid Edge 2027. The original setup reference environment used Solid Edge 2026. Available operations may still depend on the MCP server's supported tools and the Solid Edge API.
 
 For company computers, follow IT and cybersecurity requirements. Do not bypass software restrictions or expose the local CAD server to the internet.
 

@@ -29,7 +29,7 @@ The MCP server runs on your Windows computer. Solid Edge must be installed on th
 Before starting, make sure you have:
 
 - A Windows 10 or Windows 11 computer.
-- Siemens Solid Edge installed, licensed and able to open.
+- Designcenter Solid Edge 2025 or later installed, licensed and able to open (including 2025, 2026 and 2027).
 - Permission to create and save a test part in Solid Edge.
 - Internet access to download the required software and clone the GitHub repository.
 - Claude Desktop installed, with access to local MCP servers.
@@ -40,14 +40,16 @@ This project’s reference environment used:
 | Software | Reference version |
 |---|---|
 | Windows | Windows 11 |
-| Solid Edge | 2026 (build 226.00.08.04) |
+| Solid Edge | 2026 (build 226.00.08.04; reference environment) |
 | Python | 3.11.9 |
 | Git | 2.56.1.windows.1 |
 | Visual Studio Code | 1.147.0 |
 | uv | 0.13.10 |
 | Claude Desktop 6.28899.6 |
 
-Different versions may work. These are reference versions, not a guarantee that every version combination is supported.
+**Solid Edge compatibility:** The MCP server is compatible with Designcenter Solid Edge 2025 onwards, including Designcenter Solid Edge 2027. The 2026 version above is the reference environment used for this guide, not the minimum required version. Available operations may still depend on the MCP server's supported tools and the Solid Edge API.
+
+The other software versions listed are reference versions, not a guarantee that every version combination is supported.
 
 ## 3. Install the required software
 
