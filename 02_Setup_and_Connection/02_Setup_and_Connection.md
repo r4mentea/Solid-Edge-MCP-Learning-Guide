@@ -56,6 +56,17 @@ These guides use the local Solid Edge MCP server over STDIO. Gemini CLI is not t
 
 ## 5. Check that it works
 
+Use these checkpoints to confirm that each stage is progressing as expected:
+
+| Stage | Expected result |
+|---|---|
+| Install tools | Python, Git and uv commands display version numbers. |
+| Download project | The SolidEdge-MCP folder and project files are present. |
+| Prepare environment | uv sync completes and uv run python --version reports Python 3.11. |
+| Configure the client | The solidedge server entry uses the correct command and local project path. |
+| Connect | The LLM client shows solidedge as running/connected and lists its tools. |
+| Test Solid Edge | The LLM reports the version/build of the already-open Solid Edge instance without modifying a document. |
+
 After following your chosen guide:
 
 1. Open Solid Edge manually.
@@ -66,16 +77,19 @@ After following your chosen guide:
 
 Do not begin with a valuable or company-critical CAD file. Use a test document and inspect Solid Edge after every modelling operation.
 
-## 6. If the connection fails
+## 6. If something goes wrong
 
-| Symptom | First thing to check |
+Try these first:
+
+| Symptom | What to do |
 |---|---|
-| Server is not listed | Check the MCP configuration and restart the LLM application. |
-| Server cannot start | Check the Python environment, uv path and project folder path. |
-| Tools are listed but calls fail | Confirm Solid Edge is open and check the error returned by the tool. |
-| Installation is blocked | Contact your IT team for an approved installation method. |
+| A command is not recognised | Reopen PowerShell and check that the related software is installed and on PATH. |
+| A setup command fails | Read the first error message, check that you are in the SolidEdge-MCP folder, and retry only after correcting the cause. |
+| MCP server is missing or disconnected | Check the client configuration, uv path and project folder path, then restart the LLM application. |
+| Tools are listed but Solid Edge calls fail | Open Solid Edge manually and retry the read-only test. Check the tool's error message. |
+| Installation is blocked | Contact IT for an approved installation method. Do not bypass company security controls. |
 
-For more help, see the troubleshooting section in your chosen setup guide.
+Each client guide includes more specific errors, likely causes and fixes. If the issue remains unresolved, keep the full error message and the step where it occurred so someone can help diagnose it.
 
 ## Knowledge checkpoint
 
