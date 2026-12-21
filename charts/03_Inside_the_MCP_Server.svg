@@ -9,7 +9,6 @@
  </style>
 </defs>
 <rect width="1400" height="620" rx="28" fill="url(#bg)"/>
-<text x="60" y="62" class="ey">FOUNDATION 02</text>
 <text x="60" y="108" class="hd">The MCP server is the middleman</text>
 <text x="60" y="140" class="copy">It receives a request, runs the right code, and talks to Solid Edge.</text>
 
