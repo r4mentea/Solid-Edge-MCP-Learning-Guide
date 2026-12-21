@@ -44,7 +44,7 @@ This project’s reference environment used:
 | Solid Edge | 2026 (build 226.00.08.04; reference environment) |
 | Python | 3.11.9 |
 | Git | 2.56.1.windows.1 |
-| Visual Studio Code | 1.147.0 |
+| Visual Studio Code (optional editor) | 1.147.0 |
 | uv | 0.13.10 |
 | Gemini CLI (current release) |
 
@@ -89,16 +89,17 @@ git --version
 
 A Git version should appear.
 
-### 3.3 Install Visual Studio Code
+### 3.3 Optional: Install Visual Studio Code
 
-VS Code is an editor used to view the project files and configuration.
+VS Code is an optional editor for viewing project files. You do not need it to run the setup commands. You can use Notepad or another text editor to view and edit configuration files instead.
+
+If you want to use VS Code:
 
 1. Open https://code.visualstudio.com/
-2. Download the Windows installer.
-3. Run the installer and complete setup.
-4. Open Visual Studio Code.
+2. Download and run the Windows installer.
+3. Open Visual Studio Code.
 
-You do not need the code command in PowerShell for this guide. If it is not recognised, open VS Code from the Windows Start menu.
+**Terminal recommendation:** Use the regular Windows PowerShell application for the commands in this guide. You can also use Command Prompt or the VS Code integrated terminal, but some commands have different syntax in Command Prompt. If you use the VS Code terminal, select PowerShell.
 
 ### 3.4 Install uv
 
@@ -175,33 +176,24 @@ cd "$HOME\GitHub\SolidEdge-MCP"
 
 You are now inside the local MCP project folder. If you have already cloned the repository, do not clone it again; navigate into the existing folder.
 
-### 4.3 Open the project in VS Code
+### 4.3 (Optional) View the project files
 
-1. Open Visual Studio Code.
-2. Select **File → Open Folder**.
-3. Navigate to your Windows user folder, then GitHub, then SolidEdge-MCP.
-4. Select the SolidEdge-MCP folder and open it.
-5. If VS Code asks whether you trust the folder, only trust it if you obtained the repository from the expected source and are comfortable running its code.
-
-You should now see the project files in the Explorer panel.
+You can open the SolidEdge-MCP folder in VS Code if you want to browse the files. This is optional; you can complete the setup without opening the project in VS Code. Use Notepad or another text editor when you need to edit a configuration file.
 
 ## 5. Set up the Python environment
 
 A virtual environment keeps this project's Python packages separate from other Python projects on your computer.
 
-### 5.1 Open a terminal in the project folder
+### 5.1 Open PowerShell in the project folder
 
-In VS Code:
-
-1. Select **Terminal → New Terminal**.
-2. Check that the terminal is using PowerShell.
-3. Check that the current folder ends in SolidEdge-MCP.
-
-If it does not, enter:
+1. Open **Windows PowerShell** from the Start menu.
+2. Enter the command below to move into the MCP project folder:
 
 ```powershell
 cd "$HOME\GitHub\SolidEdge-MCP"
 ```
+
+The commands in this guide are written for PowerShell. Command Prompt and the VS Code integrated terminal can also be used, but Command Prompt may require different command syntax. If you use the VS Code terminal, select PowerShell.
 
 ### 5.2 Install the project dependencies
 
@@ -369,7 +361,7 @@ Inspect Solid Edge after every CAD action. A successful tool response does not a
 | Python command is not recognised | Check Python 3.11 and the Python launcher. Reopen PowerShell. |
 | git is not recognised | Check the Git installation, then close and reopen PowerShell. |
 | uv is not recognised | Reopen PowerShell and check uv's installation directory and PATH. |
-| code is not recognised | Open VS Code from the Windows Start menu. The command is not required. |
+| You do not have VS Code | No problem. VS Code is optional; use Notepad or another text editor for configuration files. |
 | uv sync --all-extras fails | Check Python, internet access and whether package downloads are restricted. |
 | MCP server is not listed or shows disconnected | Check the configuration syntax, uv path and repository folder path. Check the current folder trust status with `gemini mcp list`; only trust folders whose contents you have reviewed. |
 | Server fails to start | Run the manual server command in Step 6 and read the error message. |
@@ -407,6 +399,6 @@ This helps avoid accidentally saving test parts or drafts inside the upstream se
 - Upstream MCP server: https://github.com/tylerwagler/SolidEdge-MCP
 - Python: https://www.python.org/downloads/
 - Git: https://git-scm.com/downloads/win
-- Visual Studio Code: https://code.visualstudio.com/
+- Visual Studio Code (optional): https://code.visualstudio.com/
 - uv installation: https://docs.astral.sh/uv/getting-started/installation/
 
