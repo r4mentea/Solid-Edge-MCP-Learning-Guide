@@ -11,7 +11,6 @@
 </defs>
 <rect width="1400" height="620" rx="28" fill="url(#paper)"/>
 <circle cx="1290" cy="90" r="150" fill="#31516B" opacity=".35"/><circle cx="90" cy="560" r="170" fill="#31516B" opacity=".25"/>
-<text x="64" y="66" class="ey">FOUNDATION 01</text>
 <text x="64" y="112" class="hd">One request. Four connected parts.</text>
 <text x="64" y="145" class="sub">The AI asks for an action. Your local server passes it to Solid Edge.</text>
 
