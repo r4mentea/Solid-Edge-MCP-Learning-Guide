@@ -354,7 +354,47 @@ After the read-only test succeeds, try these prompts one at a time:
 
 Inspect Solid Edge after every CAD action. A successful tool response does not automatically prove that the resulting geometry is correct.
 
-## 9. Common setup problems
+## 9. Expected results — are you on the right track?
+
+Use this checklist as you work through the guide. If your result is different, stop at that step and troubleshoot before continuing.
+
+| Stage | What you should see |
+|---|---|
+| Software installed | py -3.11 --version, git --version and uv --version each display a version number. |
+| Project downloaded | A SolidEdge-MCP folder exists inside your GitHub folder and contains the project files. |
+| Python environment ready | uv sync --all-extras finishes without an error, and uv run python --version reports Python 3.11. |
+| MCP configuration saved | The client configuration contains a solidedge entry, with the correct uv.exe and project folder paths. |
+| MCP server connected | Your LLM application shows solidedge as running or connected, and its MCP tools are listed. |
+| Solid Edge test passed | The LLM can report the version/build of the already-open Solid Edge instance without changing a document. The result matches Help → About in Solid Edge. |
+
+**Important:** Seeing the MCP tools listed confirms that the client can discover the tools. The read-only test in Step 8 is still needed to check communication with Solid Edge.
+
+## 10. Common errors and how to fix them
+
+| Problem | Why it may happen | How to fix it |
+|---|---|---|
+| py is not recognised | Python or the Python launcher is not on PATH. | Reinstall Python 3.11 with the Python launcher enabled, or ask IT to install it. Open a new PowerShell window and retry py -3.11 --version. |
+| git is not recognised | Git is not installed or PowerShell has not refreshed PATH. | Install Git, close and reopen PowerShell, then retry git --version. |
+| uv is not recognised | uv is not installed or its folder is not on PATH. | Reopen PowerShell. Run where.exe uv. If no path appears, follow uv's Windows installation instructions or ask IT for an approved installation. |
+| node, npm or gemini is not recognised | Node.js/Gemini CLI is not installed or PATH has not refreshed. | Install Node.js LTS, close and reopen PowerShell, then check node --version and npm --version. Reinstall Gemini CLI with npm install -g @google/gemini-cli. |
+| git clone says the folder already exists | The repository was already downloaded. | Do not clone it again. Run cd "$HOME\GitHub\SolidEdge-MCP" to enter the existing folder. |
+| uv sync --all-extras fails | Python version, internet access, package download or dependency issue. | Check py -3.11 --version, confirm you are in the SolidEdge-MCP folder, then retry. If the error mentions network access or permissions, ask IT; do not bypass company controls. Keep the full error message. |
+| Gemini CLI does not install | npm cannot download the package or global installation is blocked. | Check npm --version and your internet connection. If permissions or company policy block installation, ask IT for help. |
+| Gemini CLI does not list solidedge | The settings file may be in the wrong location or its JSON may be invalid. | Check %USERPROFILE%\.gemini\settings.json. Confirm the file is named settings.json, not settings.json.txt. Check commas, quotation marks and braces. |
+| Gemini lists the server as disconnected | The folder may not be trusted, or the command/path may be incorrect. | Run gemini mcp list, check the uv command and project path, and review the project folder. Only if you trust the folder contents, use gemini trust from that folder. |
+| Gemini cannot find uv | uv is not on the PATH available to Gemini CLI. | Run where.exe uv in PowerShell and use the full path to uv.exe as the command value in settings.json. |
+| Tools are listed but the Solid Edge test fails | The MCP client can see the tools, but Solid Edge communication may not be ready. | Open Solid Edge manually, wait until it is ready, then retry the read-only test. Check the exact tool error. |
+| Software installation is blocked | Company device policy may restrict installation or downloads. | Contact IT for an approved installation method. Do not bypass company security controls. |
+
+If the server still fails, run this from PowerShell:
+
+```powershell
+uv --directory "$HOME\GitHub\SolidEdge-MCP" run solidedge-mcp
+```
+
+If it starts and remains running, stop it with **Ctrl+C**. If it fails, save the complete error message. This helps identify whether the issue is with the server environment or Gemini configuration.
+
+## 11. Keep your files organised
 
 | Problem | What to check |
 |---|---|
@@ -377,7 +417,7 @@ uv --directory "$HOME\GitHub\SolidEdge-MCP" run solidedge-mcp
 
 A startup banner followed by a process that remains running and waits for input indicates that the server started. Press **Ctrl+C** to stop it. Keep the complete error message if it fails.
 
-## 10. Keep your files organised
+## 12. Keep your files organised
 
 Keep the upstream MCP server separate from your own test files. For example:
 
@@ -392,7 +432,7 @@ C:\Users\YourWindowsUsername\GitHub\
 
 This helps avoid accidentally saving test parts or drafts inside the upstream server folder. Only use CAD files and company data in systems approved by your organisation.
 
-## 11. References
+## 13. References
 
 - Gemini CLI: https://github.com/google-gemini/gemini-cli
 - Node.js: https://nodejs.org/
