@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+<title id="title">Solid Edge MCP architecture</title><desc id="desc">A user communicates with an AI application, which uses an MCP client to call a local Python MCP server. The server uses Windows COM to communicate with Solid Edge. Results return to the user.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F8FF"/><stop offset="1" stop-color="#F7F4FF"/></linearGradient>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7186A8"/></marker>
+  <marker id="back" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8B72C8"/></marker>
+  <style>
+    .h{font:700 23px Arial,sans-serif;fill:#20304A}.s{font:16px Arial,sans-serif;fill:#52627B}.tiny{font:14px Arial,sans-serif;fill:#64748B}.tag{font:700 13px Arial,sans-serif;letter-spacing:1px}
+  </style>
+</defs>
+<rect width="1400" height="520" rx="28" fill="url(#bg)"/>
+<text x="56" y="58" class="tag" fill="#647AA0">THE CONNECTION</text>
+<text x="56" y="94" class="h" font-size="30">How a request reaches Solid Edge</text>
+<g stroke="#7186A8" stroke-width="4" fill="none" marker-end="url(#arrow)">
+  <path d="M245 252H300"/><path d="M520 252H575"/><path d="M795 252H850"/><path d="M1070 252H1125"/>
+</g>
+<g>
+  <rect x="55" y="170" width="190" height="165" rx="22" fill="#E6F0FF" stroke="#A9C7F2" stroke-width="2"/>
+  <circle cx="150" cy="213" r="23" fill="#6D9FE6"/><circle cx="150" cy="206" r="8" fill="#fff"/><path d="M132 231Q150 212 168 231" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <text x="150" y="275" text-anchor="middle" class="h">You</text><text x="150" y="301" text-anchor="middle" class="s">Describe the task</text>
+</g>
+<g>
+  <rect x="300" y="170" width="220" height="165" rx="22" fill="#EEEAFE" stroke="#C2B5F1" stroke-width="2"/>
+  <rect x="365" y="192" width="90" height="42" rx="12" fill="#8C78D5"/><text x="410" y="219" text-anchor="middle" font="700 16px Arial" fill="#fff">AI</text>
+  <text x="410" y="275" text-anchor="middle" class="h">AI application</text><text x="410" y="301" text-anchor="middle" class="s">LLM + MCP client</text>
+</g>
+<g>
+  <rect x="575" y="170" width="220" height="165" rx="22" fill="#E6F6EF" stroke="#9ED9BE" stroke-width="2"/>
+  <rect x="635" y="194" width="100" height="38" rx="10" fill="#4DA982"/><text x="685" y="219" text-anchor="middle" font="700 15px Arial" fill="#fff">PYTHON</text>
+  <text x="685" y="275" text-anchor="middle" class="h">MCP server</text><text x="685" y="301" text-anchor="middle" class="s">Provides CAD tools</text>
+</g>
+<g>
+  <rect x="850" y="170" width="220" height="165" rx="22" fill="#FFF2DF" stroke="#F0C98D" stroke-width="2"/>
+  <rect x="915" y="194" width="90" height="38" rx="10" fill="#E6A84E"/><text x="960" y="219" text-anchor="middle" font="700 15px Arial" fill="#fff">COM</text>
+  <text x="960" y="275" text-anchor="middle" class="h">Windows bridge</text><text x="960" y="301" text-anchor="middle" class="s">COM / pywin32</text>
+</g>
+<g>
+  <rect x="1125" y="170" width="220" height="165" rx="22" fill="#E3F3F4" stroke="#9CCFD2" stroke-width="2"/>
+  <rect x="1188" y="194" width="94" height="38" rx="10" fill="#4D9FA5"/><text x="1235" y="219" text-anchor="middle" font="700 14px Arial" fill="#fff">CAD API</text>
+  <text x="1235" y="275" text-anchor="middle" class="h">Solid Edge</text><text x="1235" y="301" text-anchor="middle" class="s">Creates / reads model</text>
+</g>
+<path d="M1235 365V415H410V365" fill="none" stroke="#8B72C8" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#back)"/>
+<rect x="665" y="393" width="320" height="42" rx="21" fill="#F0EBFF"/><text x="825" y="420" text-anchor="middle" class="s" fill="#715CB0">Tool result returns to the AI</text>
+<text x="56" y="478" class="tiny">The LLM requests tools. The server runs the automation. Solid Edge performs the CAD operation.</text>
+</svg>
