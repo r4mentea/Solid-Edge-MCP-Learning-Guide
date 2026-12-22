@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Streetlight design iteration stages</title>
+<desc id="desc">A conceptual engineering diagram showing a streetlight progressing from a basic pole to a base and curved arms, then internal wiring and an electrical access compartment. The stages represent prompt iterations, not a verified CAD model.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#52677d"/></marker>
+  <style>
+    .heading{font:700 25px Arial,sans-serif;fill:#172b45}.sub{font:15px Arial,sans-serif;fill:#52677d}
+    .stage{font:700 18px Arial,sans-serif;fill:#17324d}.note{font:14px Arial,sans-serif;fill:#52677d}
+    .metal{fill:#b8c6d3;stroke:#344b60;stroke-width:5;stroke-linejoin:round}
+    .detail{fill:none;stroke:#344b60;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+    .wire{fill:none;stroke:#d97736;stroke-width:4;stroke-linecap:round}
+    .lamp{fill:#f7d66b;stroke:#344b60;stroke-width:4}
+  </style>
+</defs>
+<rect width="1200" height="650" rx="26" fill="#eef3f8"/>
+<text x="60" y="58" class="heading">Streetlight design: a sequence of prompt-driven refinements</text>
+<text x="60" y="88" class="sub">Conceptual stages based on the real prompt sequence — not screenshots or a verified CAD model.</text>
+<g transform="translate(35 125)">
+  <rect width="265" height="440" rx="18" fill="#fff" stroke="#c8d4df" stroke-width="2"/>
+  <text x="22" y="38" class="stage">1. Start with the pole</text>
+  <text x="22" y="65" class="note">Create the main form</text>
+  <path d="M116 340 L133 125 L151 125 L168 340 Z" class="metal"/>
+  <path d="M93 340 H190" class="detail"/>
+  <path d="M110 352 H174" class="detail"/>
+  <text x="22" y="405" class="note">Initial request: make a</text><text x="22" y="425" class="note">streetlight pole.</text>
+</g>
+<path d="M307 345 H333" stroke="#52677d" stroke-width="4" marker-end="url(#arrow)"/>
+<g transform="translate(345 125)">
+  <rect width="265" height="440" rx="18" fill="#fff" stroke="#c8d4df" stroke-width="2"/>
+  <text x="22" y="38" class="stage">2. Shape the structure</text>
+  <text x="22" y="65" class="note">Add base and curved arms</text>
+  <path d="M116 340 L133 125 L151 125 L168 340 Z" class="metal"/>
+  <path d="M104 340 H181 L193 359 H92 Z" class="metal"/>
+  <path d="M141 135 C137 103 114 95 88 95 C68 95 60 84 57 74" class="detail"/>
+  <path d="M143 135 C147 103 170 95 196 95 C216 95 224 84 227 74" class="detail"/>
+  <path d="M46 72 H70 L74 82 H42 Z" class="lamp"/><path d="M214 72 H238 L242 82 H210 Z" class="lamp"/>
+  <text x="22" y="405" class="note">Correct placement, curve</text><text x="22" y="425" class="note">and connection to the base.</text>
+</g>
+<path d="M617 345 H643" stroke="#52677d" stroke-width="4" marker-end="url(#arrow)"/>
+<g transform="translate(655 125)">
+  <rect width="265" height="440" rx="18" fill="#fff" stroke="#c8d4df" stroke-width="2"/>
+  <text x="22" y="38" class="stage">3. Add internal details</text>
+  <text x="22" y="65" class="note">Hollow arms and route wires</text>
+  <path d="M116 340 L133 125 L151 125 L168 340 Z" class="metal"/>
+  <path d="M141 135 C137 103 114 95 88 95 C68 95 60 84 57 74" class="detail"/>
+  <path d="M143 135 C147 103 170 95 196 95 C216 95 224 84 227 74" class="detail"/>
+  <path d="M57 78 Q95 112 141 145 L128 318" class="wire"/>
+  <path d="M227 78 Q187 112 143 145" class="wire"/>
+  <path d="M128 318 L143 332 L158 318" class="wire"/>
+  <text x="22" y="405" class="note">Ask for wires and flexible</text><text x="22" y="425" class="note">routing; inspect the result.</text>
+</g>
+<path d="M927 345 H953" stroke="#52677d" stroke-width="4" marker-end="url(#arrow)"/>
+<g transform="translate(965 125)">
+  <rect width="200" height="440" rx="18" fill="#fff" stroke="#c8d4df" stroke-width="2"/>
+  <text x="18" y="38" class="stage">4. Refine access</text>
+  <text x="18" y="65" class="note">Show electrical parts</text>
+  <path d="M76 340 L91 125 L109 125 L124 340 Z" class="metal"/>
+  <rect x="82" y="265" width="35" height="56" rx="4" fill="#eaf0f5" stroke="#344b60" stroke-width="4"/>
+  <rect x="88" y="276" width="23" height="13" rx="2" fill="#e7b45d" stroke="#344b60" stroke-width="2"/>
+  <circle cx="93" cy="303" r="3" fill="#344b60"/><circle cx="106" cy="303" r="3" fill="#344b60"/>
+  <path d="M99 125 L99 265" class="wire"/>
+  <path d="M99 340 V365" class="detail"/>
+  <text x="18" y="405" class="note">Clarify the door, opening,</text><text x="18" y="425" class="note">fuse and terminals.</text>
+</g>
+<text x="60" y="610" class="sub">At every stage: inspect the CAD result → describe the difference → request a focused correction → verify.</text>
+</svg>
