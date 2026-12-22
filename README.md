@@ -15,6 +15,8 @@ For beginners, engineering students, engineers, developers and company teams who
 
 Lessons stay concise and use diagrams and practical checkpoints. Each topic answers: **What am I doing? Why does it matter? What happens behind the scenes?**
 
+> **Our learning principle:** Start with what you know, ask about what you don't know, and build towards what you imagine.
+
 ## Start learning
 
 ### 1. Foundations
