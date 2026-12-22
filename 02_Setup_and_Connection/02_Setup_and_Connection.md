@@ -7,7 +7,7 @@ Follow the short overview here, then open the setup guide for your chosen LLM cl
 ## 1. What you need
 
 - Windows computer.
-- Designcenter Solid Edge 2025 or later installed and working (including 2025, 2026 and 2027).
+- The Windows desktop version of Designcenter Solid Edge 2025 or later (including 2025, 2026 and 2027). If it is not installed, follow the [Solid Edge download and installation guide](Solid_Edge_Download_and_Installation.md).
 - An approved LLM application that supports local MCP servers.
 - Permission to install software and run local MCP servers.
 - Internet access to download the required tools and MCP project.
@@ -35,18 +35,22 @@ Use **PowerShell as the primary terminal** for the commands in these guides. Com
 
 ```mermaid
 flowchart TD
-    A["1. Check requirements"] --> B["2. Install Python, Git and uv"]
-    B --> C["3. Download the Solid Edge MCP project"]
-    C --> D["4. Install project packages with uv"]
-    D --> E["5. Configure your LLM application"]
-    E --> F["6. Restart the LLM application"]
-    F --> G["7. Check the MCP connection"]
+    A["1. Check requirements"] --> B["2. Install Solid Edge desktop"]
+    B --> C["3. Install Python, Git and uv"]
+    C --> D["4. Download the MCP project"]
+    D --> E["5. Install project packages"]
+    E --> F["6. Configure your LLM application"]
+    F --> G["7. Restart and check connection"]
     G --> H["8. Run a read-only test"]
 ```
 
 The detailed instructions and configuration differ by LLM application. Use the matching guide below.
 
-## 4. Choose your LLM setup guide
+## 4. Install Solid Edge
+
+If you do not already have Solid Edge installed, follow the [Solid Edge download and installation guide](Solid_Edge_Download_and_Installation.md). You need the Windows desktop application for this local MCP setup; a browser-only Designcenter X Solid Edge session is not sufficient.
+
+## 5. Choose your LLM setup guide
 
 - [Claude Desktop — Windows setup](Claude_Setup.md)
 - [ChatGPT Desktop — Windows setup](ChatGPT_Desktop_Setup.md)
@@ -54,7 +58,7 @@ The detailed instructions and configuration differ by LLM application. Use the m
 
 These guides use the local Solid Edge MCP server over STDIO. Gemini CLI is not the same as the Gemini website. Check that your chosen client and account support the required MCP connection method.
 
-## 5. Confirm the connection
+## 6. Confirm the connection
 
 After following your chosen guide:
 
@@ -66,7 +70,7 @@ After following your chosen guide:
 
 Do not begin with a valuable or company-critical CAD file. Use a test document and inspect Solid Edge after every modelling operation.
 
-## 6. If something goes wrong
+## 7. If something goes wrong
 
 Try these first:
 
