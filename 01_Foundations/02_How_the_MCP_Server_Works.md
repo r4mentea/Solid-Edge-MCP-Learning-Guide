@@ -61,7 +61,15 @@ You can explore these files in the [upstream SolidEdge-MCP repository](https://g
 - [`tools/_registry.py`](https://github.com/tylerwagler/SolidEdge-MCP/blob/master/src/solidedge_mcp/tools/_registry.py) — registers tools and prepares calls.
 - [`backends/connection.py`](https://github.com/tylerwagler/SolidEdge-MCP/blob/master/src/solidedge_mcp/backends/connection.py) — connects Python to Solid Edge.
 
-## Knowledge checkpoint
+## 6. Important limitation: Solid Edge Simulation
+
+The MCP server can only perform operations exposed through its registered tools. Its current toolset does not provide direct control over Solid Edge Simulation, so you should not assume the AI can set up, run or interpret an engineering simulation through MCP.
+
+You can still use Solid Edge Simulation directly in the Solid Edge application. For tasks such as stress, displacement, deformation or factor-of-safety analysis, run the appropriate study in Solid Edge and review the results yourself.
+
+**Remember:** Creating or modifying a 3D model is not the same as validating its engineering performance. A model generated through MCP is not automatically simulation-tested or verified.
+
+## 7. Knowledge checkpoint
 
 1. What is an MCP tool?
 2. What does Python do between the LLM and Solid Edge?
