@@ -4,16 +4,7 @@ A first attempt may not produce the expected model. Instead of restarting with a
 
 ## 1. Use a simple cycle
 
-```mermaid
-flowchart TD
-    A["Describe the task"] --> B["LLM plans and uses MCP tools"]
-    B --> C["Inspect the Solid Edge result"]
-    C --> D{"Is it correct?"}
-    D -->|"Yes"| E["Verify and save"]
-    D -->|"No"| F["Describe the difference"]
-    F --> G["Ask for a focused correction"]
-    G --> C
-```
+![The iterative prompting cycle](../charts/06_Iterative_Prompting_Cycle.svg)
 
 ## 2. Describe what is wrong
 
