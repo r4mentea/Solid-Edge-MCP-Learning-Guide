@@ -4,6 +4,8 @@
 
 **Audience:** Beginners, engineering students, engineers, developers and teams learning MCP for Solid Edge.
 
+> **Start with what you know, ask about what you don't know, and build towards what you imagine.**
+
 ## Learning outcomes
 
 By the end of this module, you should be able to:
