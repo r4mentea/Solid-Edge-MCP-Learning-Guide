@@ -23,6 +23,7 @@ Lessons stay concise and use diagrams and practical checkpoints. Each topic answ
 
 ### 2. Setup and connection
 - [Module 02 — Setup and connection](02_Setup_and_Connection/02_Setup_and_Connection.md)
+- [Download and install Designcenter Solid Edge](02_Setup_and_Connection/Solid_Edge_Download_and_Installation.md) — skip this if the Windows desktop version is already installed.
 - Choose the detailed guide for your LLM client:
   - [Claude Desktop setup](02_Setup_and_Connection/Claude_Setup.md)
   - [ChatGPT Desktop setup](02_Setup_and_Connection/ChatGPT_Desktop_Setup.md)
@@ -52,7 +53,7 @@ These guides cover local setup paths. A local STDIO MCP server is different from
 ## Repository map
 
 - `01_Foundations/` — MCP concepts, architecture and how the server works.
-- `02_Setup_and_Connection/` — setup module and detailed Claude, ChatGPT and Gemini connection guides.
+- `02_Setup_and_Connection/` — Solid Edge installation, setup module and detailed Claude, ChatGPT and Gemini connection guides.
 - `03_Prompt_Learning/` — clear prompting, iterative refinement and engineering thinking.
 - `04_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
 - `04_Exercises/02_Assembly_learning/` — assembly and engineering design exercises.
