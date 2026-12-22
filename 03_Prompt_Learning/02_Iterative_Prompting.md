@@ -46,68 +46,108 @@ For a larger design, check each stage before continuing:
 - Components placed and fit checked.
 - Final model reviewed and saved.
 
-## Practice
-
-Ask the LLM to create a simple plate with a hole. Inspect the result and then give it one deliberate change, such as changing the hole diameter or moving its position.
-
-Compare the result with your request. Did the LLM understand the change? Did it preserve the rest of the model?
-
-**Remember:** prompting is a conversation. Give clear instructions, inspect the result, explain what needs changing and verify the correction.
-
-
 ## Real example: Developing a streetlight pole
 
-This example follows a real sequence of prompts used with Claude and the Solid Edge MCP server. The prompts were informal and often depended on what the user could see in the CAD model. That is normal in iterative design.
+This example is based on a real sequence of prompts used with Claude and the Solid Edge MCP server. The user's prompts are kept informal to show how a real design conversation can develop. Claude's questions and suggestions are shown separately so you can see how the AI can help guide the next step.
 
 ![Conceptual stages of the streetlight design](../charts/05_Streetlight_Design_Iterations.svg)
 
 *The diagram is a simplified explanation of the design stages. It is not a screenshot of the user's CAD model.*
 
-### 1. Start with the main shape
+### 1. Start with a basic model
 
-The first requests focused on creating the streetlight pole and its base, then adding the lights. The user also supplied street-lighting guideline points and asked the LLM to report which requirements it could not carry out.
+The first requests were short:
 
-**What this teaches:** Start with the overall object, then introduce important design requirements. Supplying requirements gives the LLM more context than simply asking it to make a streetlight.
+> can you craft a street light pole on solid edge
 
-### 2. Inspect and correct the structure
+> make a base for this pole
 
-As the model developed, the user asked the LLM to:
-- Carry out the requested modelling steps in order.
-- Check the lighting and ground/platform arrangement.
-- Identify an unexpected rectangular feature near the bottom.
-- Move the base so it sat correctly on the ground.
-- Change the straight arms into curved arms.
-- Improve the shape where the two arms branched from the pole.
+The user then asked for lights and supplied street-lighting requirements, including stability and wind loading, materials and galvanising, a tapered octagonal column, double-arm poles, maintainable luminaires, earthing, an access door and sensors:
 
-Some follow-up prompts were very short, such as **“Do number 2”** and **“So 2.”** These worked because they referred to options or steps already discussed.
+> yes please, and i want you to add lights as well, follow these guidelines, if cannot do some then tell me which ones cant be done and suggest whether it will be helpful
 
-**What this teaches:** Short prompts can work when the conversation has clear context. If the reference is unclear, name the feature or repeat the intended change.
+**What this teaches:** You do not need to write a perfect prompt at the beginning. Start with the object, then provide the requirements and reference information that will help the LLM understand what you are trying to make.
 
-### 3. Add details and functionality
+### 2. Choose the next modelling step
 
-The next requests asked for hollow arms, internal wires and flexible wire routing. The user then asked about the rectangular feature again and explored whether it could provide access to switches or wiring.
+Claude suggested several possible improvements and asked the user which to do first:
 
-The design was refined to include an access door, a visible opening, a fuse, wires and terminals.
+- Rebuild the pole as a tapered octagon using a loft.
+- Add an earth stud and a door panel.
+- Split the model into an assembly containing the pole, bolts and luminaires so that different materials could be assigned.
 
-**What this teaches:** Develop the main geometry first. Add internal details after the overall structure is in place, and ask the LLM to explain unfamiliar features before deciding whether to keep them.
+Claude also asked:
 
-### 4. Check what actually changed
+> Want me to do the anchor bolts next?
 
-At one point, the user reported **“I see nothing”** and clarified that the pole needed a visible hole or door opening so the electrical components could be seen.
+The user sometimes chose from a list rather than describing the operation again. For example, one selected action was to tilt the luminaires toward the road and add a road and kerb to the ground slab.
 
-**What this teaches:** Do not assume that a successful tool response means the requested feature is visible or correct. Inspect the model in Solid Edge. If the result is missing, explain exactly what should be visible and where.
+**What this teaches:** An LLM can suggest a sensible order of work and offer options. You still need to decide which option matches your design intent. When documenting a choice, include the actual action—not just its option number.
 
-### 5. What to learn from this example
+### 3. Inspect the shape and refine it
 
-- Build the main form before adding small details.
+As the model developed, the user gave follow-up instructions such as:
+
+> is there a way to add lighting on it? test the luminosity and also give a platform ground for this street pole. whats the rectangular thing at the bottom of the pole?
+
+> the base should be oon the ground not under. here is the lta street lighting guideline.
+
+> could the lamp post be curved out instead of a perpendicular shape?
+
+> the protrusion in the middle between the arms annoys me, either remove it or add a little detail to look it very smooth and appealing to look at
+
+> as in remove it where there's nothing protruding and its js a smooth transition into the arms as if the pole split into 2 arms
+
+These prompts show how inspection leads to more specific design feedback. The user noticed the base position, the shape of the arms and an unwanted protrusion, then described the appearance they wanted instead.
+
+**What this teaches:** Look at the actual CAD model and describe what you see. Explaining what looks wrong—and what you want instead—is more useful than simply asking the LLM to make it better.
+
+### 4. Add internal details and electrical features
+
+The user next explored how to add details inside the pole and arms:
+
+> we can make the arms hollow, but also add the wires that connects to the light
+
+> ok do 1,2 and 3, and then try to make the wires felxbile
+
+Claude later suggested three possible next steps:
+
+1. Widen the median to 2.2 m for the 1,000 mm clearance.
+2. Add 25 mm J-bolts and a bigger base plate.
+3. Add a junction box or fuse at the door opening for the cable.
+
+The user selected the second suggestion. In a later instruction, the user also asked for four M8 earth bolts inside the pole.
+
+The user asked what the rectangular feature at the bottom was and whether it could be used to access the switch or wiring. The conversation then developed into an access-door feature with visible electrical components:
+
+> ok then can you make it to where it is a door, and when it opens, it can see the fuse and terminals, add the fuse and wires
+
+**What this teaches:** Build the main geometry first, then add details that serve a purpose. Ask the LLM to explain unfamiliar features before deciding whether to keep or modify them. When choosing from a list, repeat the selected action in your own words so the conversation remains clear.
+
+### 5. Check visibility and connections
+
+At one point, the user reported that the electrical details were not visible and clarified what was needed:
+
+> i see nothing, if you could, patch a hole at the bttom of the pole for where the door panel connects, which shows the fuse/wires/terminal. this is to show that when you open the door panel, you can see what is inside.
+
+The user also asked for mate constraints so that the separate parts would be properly connected.
+
+**What this teaches:** A feature being created does not mean it is visible or correctly connected. Inspect the model in Solid Edge. If something is missing, explain what should be visible, where it should be and how it should relate to nearby parts.
+
+### 6. What to learn from this example
+
+- Begin with the main shape; add detail in stages.
 - Give the LLM requirements and relevant reference material.
-- Use follow-up prompts to correct one design issue at a time.
+- Inspect the model and describe the specific change you want.
+- Treat AI suggestions as options, not instructions you must accept.
+- When choosing an option, repeat its meaning instead of replying only with a number.
 - Ask what an unfamiliar feature is before modifying it.
-- Be specific about visibility, position and connection when a feature is not clear.
-- Inspect the CAD model after every important change.
+- Check that parts are visible, positioned correctly and connected as intended.
 
 **Engineering reminder:** A model that looks like a streetlight is not automatically safe or compliant. Structural strength, wind loading, materials, corrosion protection, electrical safety, earthing and lighting performance require appropriate engineering checks. A visual model alone does not prove these requirements are met.
 
 ### Try it yourself
 
-Choose a simple object and develop it in stages. After each stage, inspect the Solid Edge model and write one follow-up prompt that describes a specific improvement. Check that the change was made without damaging the parts that were already correct.
+Choose a simple object and develop it in stages. After each stage, inspect the Solid Edge model and write one follow-up prompt that describes a specific improvement. If the LLM offers several options, choose one and restate the action in your own words. Check that the change was made without damaging the parts that were already correct.
+
+**Remember:** Prompting is a conversation. Give clear instructions, inspect the result, explain what needs changing and verify the correction.
