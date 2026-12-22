@@ -1,10 +1,25 @@
 # Iterative Prompting
 
-A first attempt may not produce the expected model. Instead of restarting with a completely new request, use follow-up prompts to inspect and improve the result.
+A first attempt may not produce the expected model. That is normal. Instead of restarting with a completely new request, use the conversation to inspect, understand and improve the result.
+
+You do not need to know every detail before starting. A simple first prompt can give you something to react to. As you inspect the model, ask questions about unfamiliar parts, consider suggestions and decide what you want to develop next.
+
+The earlier prompts provide context for later requests. You can build on that context rather than repeating the whole design every time. If an important requirement is misunderstood or no longer clear, explain it again.
 
 ## 1. Use a simple cycle
 
 ![The iterative prompting cycle](../charts/06_Iterative_Prompting_Cycle.svg)
+
+A useful cycle is not only about correcting mistakes. It is also about learning what is possible:
+
+1. **Prompt:** Start with an idea, even if it is broad.
+2. **Inspect:** Look at what the LLM created in Solid Edge.
+3. **Question:** Ask what unfamiliar features do, why they were chosen or what alternatives exist.
+4. **Decide:** Choose what you want to keep, change or explore.
+5. **Prompt again:** Give the next instruction using what you have learned.
+
+You can ask questions after every important result, not just when something goes wrong. This helps you understand the design and make your own decisions.
+
 
 ## 2. Describe what is wrong
 
@@ -57,7 +72,7 @@ The user then asked for lights and supplied street-lighting requirements, includ
 
 > yes please, and i want you to add lights as well, follow these guidelines, if cannot do some then tell me which ones cant be done and suggest whether it will be helpful
 
-**What this teaches:** You do not need to write a perfect prompt at the beginning. Start with the object, then provide the requirements and reference information that will help the LLM understand what you are trying to make.
+**What this teaches:** You do not need to write a perfect prompt at the beginning. The simple request created a starting point. The later message added context as the learner discovered which requirements mattered. That progression is part of learning, not a failure to prompt properly.
 
 ### 2. Choose the next modelling step
 
@@ -141,4 +156,4 @@ The user also asked for mate constraints so that the separate parts would be pro
 
 Choose a simple object and develop it in stages. After each stage, inspect the Solid Edge model and write one follow-up prompt that describes a specific improvement. If the LLM offers several options, choose one and restate the action in your own words. Check that the change was made without damaging the parts that were already correct.
 
-**Remember:** Prompting is a conversation. Give clear instructions, inspect the result, explain what needs changing and verify the correction.
+**Remember:** Prompting is a conversation. Start with an idea, inspect what is created, ask questions, make your own decisions and build on the context. Be precise when you know what matters, but do not let the pressure to write a perfect first prompt stop you from beginning.
