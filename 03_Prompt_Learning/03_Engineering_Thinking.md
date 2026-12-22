@@ -73,19 +73,7 @@ These are starting points, not a complete list. Identify the regulator and requi
 
 Use this simple engineering workflow:
 
-```mermaid
-flowchart TD
-    A["Identify the real problem"] --> B["Define what the design must do"]
-    B --> C["Ask why each requirement matters"]
-    C --> D["Research solutions, materials and requirements"]
-    D --> E["Check standards and applicable Singapore regulations"]
-    E --> F["Plan the design and calculations"]
-    F --> G["Create the CAD model"]
-    G --> H["Inspect, calculate and test"]
-    H --> I{"Does the evidence meet the requirements?"}
-    I -->|No| C
-    I -->|Yes| J["Document the result and remaining risks"]
-```
+![Engineering workflow from problem identification to evidence-based verification](../charts/07_Engineering_Thinking_Workflow.svg)
 
 Do not jump straight from an idea to a detailed CAD model. Research and requirements help you decide what to model in the first place.
 
