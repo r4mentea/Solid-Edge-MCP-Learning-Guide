@@ -43,7 +43,21 @@ MCP can help users:
 - Explore design ideas and make changes through conversation.
 - Reduce repetitive interaction for tasks the server can automate.
 
-**MCP does not automatically make every task faster or easier.** Its usefulness depends on the available tools, the quality of the instructions and the complexity of the model.
+**MCP does not automatically make every task faster or easier.** Its usefulness depends on the available tools, the conversation and the complexity of the model.
+
+### Start with an idea, then develop it
+
+You do not need to be an experienced CAD user or know every design detail before you begin. A simple request such as:
+
+> make a street light
+
+is a reasonable starting point. The LLM can help create an initial concept. You can then inspect it, ask what unfamiliar features are for, explore alternatives and decide what you want to change.
+
+Each prompt adds to the conversation. The LLM can use the earlier context to understand follow-up requests, so you do not have to describe the entire design again every time. If an important detail is unclear or may have been lost, restate it.
+
+The aim is not to write the perfect prompt on the first attempt. It is to use the conversation to discover, understand and gradually develop your design.
+
+**Remember:** You can start with limited knowledge. Your questions, observations and design decisions are part of the learning process.
 
 ## 3. Understanding the architecture
 
