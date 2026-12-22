@@ -79,15 +79,15 @@ The user sometimes chose from a list rather than describing the operation again.
 
 As the model developed, the user gave follow-up instructions such as:
 
-> is there a way to add lighting on it? test the luminosity and also give a platform ground for this street pole. whats the rectangular thing at the bottom of the pole?
+> is there a way to add lighting on it? test the luminosity and also give a platform ground for this street pole. what's the rectangular thing at the bottom of the pole?
 
-> the base should be oon the ground not under. here is the lta street lighting guideline.
+> the base should be on the ground, not underneath. here is the lta street lighting guideline.
 
 > could the lamp post be curved out instead of a perpendicular shape?
 
 > the protrusion in the middle between the arms annoys me, either remove it or add a little detail to look it very smooth and appealing to look at
 
-> as in remove it where there's nothing protruding and its js a smooth transition into the arms as if the pole split into 2 arms
+> as in remove it where there's nothing protruding and it's just a smooth transition into the arms as if the pole split into 2 arms
 
 These prompts show how inspection leads to more specific design feedback. The user noticed the base position, the shape of the arms and an unwanted protrusion, then described the appearance they wanted instead.
 
@@ -99,7 +99,7 @@ The user next explored how to add details inside the pole and arms:
 
 > we can make the arms hollow, but also add the wires that connects to the light
 
-> ok do 1,2 and 3, and then try to make the wires felxbile
+> ok do 1,2 and 3, and then try to make the wires flexible
 
 Claude later suggested three possible next steps:
 
@@ -119,7 +119,7 @@ The user asked what the rectangular feature at the bottom was and whether it cou
 
 At one point, the user reported that the electrical details were not visible and clarified what was needed:
 
-> i see nothing, if you could, patch a hole at the bttom of the pole for where the door panel connects, which shows the fuse/wires/terminal. this is to show that when you open the door panel, you can see what is inside.
+> i see nothing, if you could, patch a hole at the bottom of the pole for where the door panel connects, which shows the fuse/wires/terminal. this is to show that when you open the door panel, you can see what is inside.
 
 The user also asked for mate constraints so that the separate parts would be properly connected.
 
