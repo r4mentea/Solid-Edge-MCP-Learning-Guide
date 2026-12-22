@@ -33,16 +33,7 @@ For company computers, follow IT and cybersecurity requirements. Do not bypass s
 
 Use **PowerShell as the primary terminal** for the commands in these guides. Command Prompt and the VS Code integrated terminal can also work, but some commands use different syntax in Command Prompt. VS Code is optional; another text editor can be used to view or edit configuration files.
 
-```mermaid
-flowchart TD
-    A["1. Check requirements"] --> B["2. Install Solid Edge desktop"]
-    B --> C["3. Install Python, Git and uv"]
-    C --> D["4. Download the MCP project"]
-    D --> E["5. Install project packages"]
-    E --> F["6. Configure your LLM application"]
-    F --> G["7. Restart and check connection"]
-    G --> H["8. Run a read-only test"]
-```
+![Three stages of setting up and connecting Solid Edge MCP](../charts/04_Setup_and_Connection.svg)
 
 The detailed instructions and configuration differ by LLM application. Use the matching guide below.
 
