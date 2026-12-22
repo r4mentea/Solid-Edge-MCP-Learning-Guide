@@ -1,25 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
-<title id="title">Engineering thinking workflow</title><desc id="desc">A colourful sequence from identifying a problem through defining requirements, researching, checking applicable rules, planning, modelling and testing, with an evidence review loop.</desc>
-<defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#26324a" flood-opacity=".12"/></filter><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#8290a5"/></marker></defs>
-<rect width="1200" height="700" rx="34" fill="#f0f7f4"/><circle cx="1080" cy="100" r="150" fill="#d9eee5"/><circle cx="90" cy="650" r="160" fill="#e7e1fb"/>
-<text x="70" y="75" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#43866d">FROM IDEA TO VERIFIED DESIGN</text>
-<text x="70" y="126" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#22364a">Think before you model</text>
-<text x="70" y="165" font-family="Arial,sans-serif" font-size="21" fill="#65788a">Understand the problem, make informed choices and check the evidence.</text>
+<title id="title">Engineering thinking workflow</title><desc id="desc">A warm, confident engineering workflow with deep indigo, rust orange and sage accents, moving from identifying a problem to evidence-based verification.</desc>
+<defs>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#352C3A" flood-opacity=".13"/></filter>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#766B76"/></marker>
+</defs>
+<rect width="1200" height="700" rx="34" fill="#F7F1E9"/>
+<path d="M0 0H1200V190H0Z" fill="#302D49"/>
+<circle cx="1090" cy="72" r="155" fill="#514B70" opacity=".65"/><circle cx="1130" cy="30" r="80" fill="#74627A" opacity=".32"/>
+<text x="70" y="72" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2.2" fill="#E8B16B">ENGINEERING THINKING</text>
+<text x="70" y="125" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#FFFFFF">From idea to verified design</text>
+<text x="70" y="163" font-family="Arial,sans-serif" font-size="20" fill="#E5DDE8">Understand the problem, make informed choices and check the evidence.</text>
 <g filter="url(#shadow)">
-<rect x="70" y="225" width="300" height="105" rx="22" fill="#fff"/><rect x="450" y="225" width="300" height="105" rx="22" fill="#fff"/><rect x="830" y="225" width="300" height="105" rx="22" fill="#fff"/>
-<rect x="830" y="410" width="300" height="105" rx="22" fill="#fff"/><rect x="450" y="410" width="300" height="105" rx="22" fill="#fff"/><rect x="70" y="410" width="300" height="105" rx="22" fill="#fff"/>
+<rect x="70" y="230" width="300" height="105" rx="20" fill="#FFFFFF"/>
+<rect x="450" y="230" width="300" height="105" rx="20" fill="#FFFFFF"/>
+<rect x="830" y="230" width="300" height="105" rx="20" fill="#FFFFFF"/>
+<rect x="830" y="415" width="300" height="105" rx="20" fill="#FFFFFF"/>
+<rect x="450" y="415" width="300" height="105" rx="20" fill="#FFFFFF"/>
+<rect x="70" y="415" width="300" height="105" rx="20" fill="#FFFFFF"/>
 </g>
 <g font-family="Arial,sans-serif">
-<rect x="70" y="225" width="12" height="105" rx="6" fill="#f2bd68"/><text x="105" y="267" font-size="23" font-weight="700" fill="#26364d">1. Identify the problem</text><text x="105" y="300" font-size="18" fill="#6a788c">Who needs it, and why?</text>
-<rect x="450" y="225" width="12" height="105" rx="6" fill="#82c6a6"/><text x="485" y="267" font-size="23" font-weight="700" fill="#26364d">2. Define requirements</text><text x="485" y="300" font-size="18" fill="#6a788c">What must the design do?</text>
-<rect x="830" y="225" width="12" height="105" rx="6" fill="#8bbde8"/><text x="865" y="267" font-size="23" font-weight="700" fill="#26364d">3. Research</text><text x="865" y="300" font-size="18" fill="#6a788c">Explore solutions and evidence.</text>
-<rect x="830" y="410" width="12" height="105" rx="6" fill="#c2a7e8"/><text x="865" y="452" font-size="23" font-weight="700" fill="#26364d">4. Check requirements</text><text x="865" y="485" font-size="18" fill="#6a788c">Find relevant standards and rules.</text>
-<rect x="450" y="410" width="12" height="105" rx="6" fill="#efa39c"/><text x="485" y="452" font-size="23" font-weight="700" fill="#26364d">5. Plan the design</text><text x="485" y="485" font-size="18" fill="#6a788c">Choose parts, materials and checks.</text>
-<rect x="70" y="410" width="12" height="105" rx="6" fill="#e7c96e"/><text x="105" y="452" font-size="23" font-weight="700" fill="#26364d">6. Model and test</text><text x="105" y="485" font-size="18" fill="#6a788c">Inspect, calculate and test the result.</text>
+<rect x="70" y="230" width="12" height="105" rx="6" fill="#C86B4B"/><circle cx="112" cy="266" r="16" fill="#F3DED5"/><text x="112" y="272" text-anchor="middle" font-size="16" font-weight="700" fill="#853F2D">1</text><text x="140" y="274" font-size="22" font-weight="700" fill="#302D49">Identify the problem</text><text x="105" y="309" font-size="18" fill="#6D6570">Who needs it, and why?</text>
+<rect x="450" y="230" width="12" height="105" rx="6" fill="#D39A43"/><circle cx="492" cy="266" r="16" fill="#F5E9D2"/><text x="492" y="272" text-anchor="middle" font-size="16" font-weight="700" fill="#79571E">2</text><text x="520" y="274" font-size="22" font-weight="700" fill="#302D49">Define requirements</text><text x="485" y="309" font-size="18" fill="#6D6570">What must the design do?</text>
+<rect x="830" y="230" width="12" height="105" rx="6" fill="#548A86"/><circle cx="872" cy="266" r="16" fill="#DDEBE6"/><text x="872" y="272" text-anchor="middle" font-size="16" font-weight="700" fill="#285A55">3</text><text x="900" y="274" font-size="22" font-weight="700" fill="#302D49">Research</text><text x="865" y="309" font-size="18" fill="#6D6570">Explore solutions and evidence.</text>
+<rect x="830" y="415" width="12" height="105" rx="6" fill="#76628D"/><circle cx="872" cy="451" r="16" fill="#E8E1EF"/><text x="872" y="457" text-anchor="middle" font-size="16" font-weight="700" fill="#4D3E65">4</text><text x="900" y="459" font-size="22" font-weight="700" fill="#302D49">Check requirements</text><text x="865" y="494" font-size="18" fill="#6D6570">Find relevant standards and rules.</text>
+<rect x="450" y="415" width="12" height="105" rx="6" fill="#C86B4B"/><circle cx="492" cy="451" r="16" fill="#F3DED5"/><text x="492" y="457" text-anchor="middle" font-size="16" font-weight="700" fill="#853F2D">5</text><text x="520" y="459" font-size="22" font-weight="700" fill="#302D49">Plan the design</text><text x="485" y="494" font-size="18" fill="#6D6570">Choose parts, materials and checks.</text>
+<rect x="70" y="415" width="12" height="105" rx="6" fill="#548A86"/><circle cx="112" cy="451" r="16" fill="#DDEBE6"/><text x="112" y="457" text-anchor="middle" font-size="16" font-weight="700" fill="#285A55">6</text><text x="140" y="459" font-size="22" font-weight="700" fill="#302D49">Model and test</text><text x="105" y="494" font-size="18" fill="#6D6570">Inspect, calculate and test the result.</text>
 </g>
-<g fill="none" stroke="#8290a5" stroke-width="4" stroke-linecap="round" marker-end="url(#arr)"><path d="M372 277H440"/><path d="M752 277H820"/><path d="M980 338V400"/><path d="M822 462H760"/><path d="M442 462H380"/></g>
-<path d="M220 520V575H980V525" fill="none" stroke="#9b8acb" stroke-width="4" stroke-dasharray="10 9" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="380" y="555" width="440" height="78" rx="24" fill="#e4dcfa" stroke="#c7b8ec" stroke-width="2"/>
-<text x="600" y="588" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#4e427d">Does the evidence meet the requirements?</text><text x="600" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#66598f">If not, revisit the requirements or design.</text>
-<text x="70" y="672" font-family="Arial,sans-serif" font-size="16" fill="#65788a">A CAD model is one part of the process—not proof that a design is safe or compliant.</text>
+<g fill="none" stroke="#766B76" stroke-width="4" stroke-linecap="round" marker-end="url(#arr)"><path d="M372 282H440"/><path d="M752 282H820"/><path d="M980 343V405"/><path d="M822 467H760"/><path d="M442 467H380"/></g>
+<path d="M220 525V575H980V530" fill="none" stroke="#76628D" stroke-width="4" stroke-dasharray="10 9" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="380" y="555" width="440" height="78" rx="22" fill="#E8E1EF" stroke="#B7A8C7" stroke-width="2"/>
+<text x="600" y="588" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#4D3E65">Does the evidence meet the requirements?</text><text x="600" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#655775">If not, revisit the requirements or design.</text>
+<text x="70" y="672" font-family="Arial,sans-serif" font-size="16" fill="#6D6570">A CAD model is one part of the process—not proof that a design is safe or compliant.</text>
 </svg>
