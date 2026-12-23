@@ -1,17 +1,21 @@
 # Exercise 01 — Sketch and Extrude a Block
 
-**Goal:** Create a 3D block from a 2D rectangle.
+**Goal:** Create a 3D block from a 2D sketch.
 
 ## Challenge
 
-Create a rectangular block measuring **100 × 50 × 20 mm**.
+Create a rectangle measuring **100 × 50 mm** and extrude it **20 mm** to form a solid block.
 
-## Check your result
+## Design questions
 
-- Is the block a solid?
-- Are its dimensions correct?
-- Is it saved as a new part?
+- Which plane should you sketch on?
+- How will you make sure the rectangle has the correct dimensions?
+- What happens when you change the extrusion direction or distance?
 
-**Think about it:** What changes if you increase the extrusion height?
+## Build and check
+
+Create the 2D rectangle, then extrude it into a solid. Check that the final block measures **100 × 50 × 20 mm** and save it as a new part.
+
+**Improve it:** Change the block's dimensions or extrusion height and compare the results.
 
 [Need ideas for what to try next?](../Prompt_Examples.md#exercise-01--sketch-and-extrude-a-block).
