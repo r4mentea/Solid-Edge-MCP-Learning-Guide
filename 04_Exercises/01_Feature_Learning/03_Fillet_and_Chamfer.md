@@ -23,4 +23,4 @@ Apply each feature and inspect the results in Solid Edge. Check that the edges l
 
 **Improve it:** Try different fillet or chamfer sizes and compare the finish.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#exercise-03--fillet-and-chamfer-edges).
+[Need ideas for what to try next?](../Guiding_Prompts.md#exercise-03--fillet-and-chamfer-edges).
