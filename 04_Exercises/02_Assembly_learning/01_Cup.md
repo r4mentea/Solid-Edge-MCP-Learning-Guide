@@ -10,4 +10,4 @@ Design a cup with a flat base, hollow body and comfortable rim. Decide its capac
 
 What could make the cup more comfortable or practical to use? Consider its material, handle, sleeve or coaster.
 
-[See example prompts](../Prompt_Examples.md#project-01--design-a-cup).
+[Need ideas for what to try next?](../Prompt_Examples.md#project-01--design-a-cup).
