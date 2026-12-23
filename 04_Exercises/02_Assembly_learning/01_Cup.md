@@ -1,13 +1,22 @@
 # Project 01 — Design a Cup
 
-**Goal:** Create a reusable cup with a hollow interior.
+**Goal:** Create a simple reusable cup with a hollow interior.
 
 ## Challenge
 
-Design a cup with a flat base, hollow body and comfortable rim. Decide its capacity, wall thickness and overall shape.
+Ask your LLM to help design and model a cup with a flat base, hollow body and comfortable rim.
 
-## Explore further
+## Design questions
 
-What could make the cup more comfortable or practical to use? Consider its material, handle, sleeve or coaster.
+- What capacity should the cup hold?
+- How thick should the walls and base be?
+- Should the sides be straight or tapered?
+- Is the cup stable when placed on a flat surface?
+
+## Build and check
+
+Create the cup body and hollow its interior. Check the overall dimensions, wall thickness and that the cup can stand upright.
+
+**Improve it:** Add a handle, sleeve or coaster.
 
 [Need ideas for what to try next?](../Prompt_Examples.md#project-01--design-a-cup).
