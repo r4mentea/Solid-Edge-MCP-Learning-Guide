@@ -19,4 +19,4 @@ Create the bottle body, hollow the inside and model the cap as a separate part. 
 
 **Improve it:** Add grip grooves or a carrying loop.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#project-02--design-a-water-bottle).
+[Need ideas for what to try next?](../Guiding_Prompts.md#project-02--design-a-water-bottle).
