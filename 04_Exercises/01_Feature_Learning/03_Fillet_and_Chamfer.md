@@ -2,19 +2,25 @@
 
 **Goal:** Explore two ways to modify sharp edges.
 
+## Before you start
+
+Use separate copies of your original block from Exercise 01 for the two tasks.
+
 ## Challenge
 
-Using separate copies of your original block:
+- Apply a **2 mm fillet** to suitable edges on the first block.
+- Apply a **2 mm chamfer** to suitable edges on the second block.
 
-- Apply a **2 mm fillet** to suitable edges.
-- Apply a **2 mm chamfer** to suitable edges.
+## Design questions
 
-## Check your result
+- How does a fillet change the shape of an edge?
+- How is a chamfer different?
+- Where might each edge treatment be useful?
 
-- Are the filleted edges rounded?
-- Are the chamfered edges bevelled?
-- Do both parts remain valid solids?
+## Build and check
 
-**Think about it:** When might you choose a fillet instead of a chamfer?
+Apply each feature and inspect the results in Solid Edge. Check that the edges look as intended and both parts remain valid solids.
+
+**Improve it:** Try different fillet or chamfer sizes and compare the finish.
 
 [Need ideas for what to try next?](../Prompt_Examples.md#exercise-03--fillet-and-chamfer-edges).
