@@ -1,18 +1,25 @@
 # Exercise 04 — Create and Pattern Holes
 
-**Goal:** Create repeated features efficiently.
+**Goal:** Create repeated features without modelling each one separately.
+
+## Before you start
+
+Open a fresh copy of the block from Exercise 01.
 
 ## Challenge
 
-On a copy of your block, create an **8 mm diameter, 20 mm deep hole**, then pattern it to make **10 holes in total**. Keep the pattern evenly spaced and within the top face.
+Create an **8 mm diameter, 20 mm deep hole** on the top face. Use a rectangular pattern to create **10 holes in total**, evenly spaced across the face.
 
-## Check your result
+## Design questions
 
-- Are there 10 holes?
-- Are their dimensions correct?
-- Are they evenly spaced and within the face?
-- Does the part remain a valid solid?
+- How many rows and columns would suit the layout?
+- How much space should remain between the holes and the edges?
+- Where could repeated holes be useful in an engineering design?
 
-**Think about it:** Where could a repeated-hole pattern be useful?
+## Build and check
+
+Create the first hole, then pattern it across the top face. Check that there are 10 holes, that they are evenly spaced and that they all fit within the face.
+
+**Improve it:** Change the number of holes or the spacing and compare the layouts.
 
 [Need ideas for what to try next?](../Prompt_Examples.md#exercise-04--create-and-pattern-holes).
