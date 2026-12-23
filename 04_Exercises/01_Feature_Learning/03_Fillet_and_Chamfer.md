@@ -17,4 +17,4 @@ Using separate copies of your original block:
 
 **Think about it:** When might you choose a fillet instead of a chamfer?
 
-[See example prompts](../Prompt_Examples.md#exercise-03--fillet-and-chamfer-edges).
+[Need ideas for what to try next?](../Prompt_Examples.md#exercise-03--fillet-and-chamfer-edges).
