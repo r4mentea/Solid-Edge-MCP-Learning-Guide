@@ -19,4 +19,4 @@ Start with the outer form, then create separate shell parts and simple internal 
 
 **Improve it:** Add a cable opening or side buttons.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#project-03--design-a-computer-mouse).
+[Need ideas for what to try next?](../Guiding_Prompts.md#project-03--design-a-computer-mouse).
