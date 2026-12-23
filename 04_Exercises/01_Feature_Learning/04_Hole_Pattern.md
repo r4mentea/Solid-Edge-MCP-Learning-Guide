@@ -22,4 +22,4 @@ Create the first hole, then pattern it across the top face. Check that there are
 
 **Improve it:** Change the number of holes or the spacing and compare the layouts.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#exercise-04--create-and-pattern-holes).
+[Need ideas for what to try next?](../Guiding_Prompts.md#exercise-04--create-and-pattern-holes).
