@@ -14,4 +14,4 @@ Create a rectangular block measuring **100 × 50 × 20 mm**.
 
 **Think about it:** What changes if you increase the extrusion height?
 
-[See example prompts](../Prompt_Examples.md#exercise-01--sketch-and-extrude-a-block).
+[Need ideas for what to try next?](../Prompt_Examples.md#exercise-01--sketch-and-extrude-a-block).
