@@ -14,4 +14,4 @@ Using a copy of your block from Exercise 01, create a **20 mm diameter hole** th
 
 **Think about it:** How is a through-hole different from a blind hole?
 
-[See example prompts](../Prompt_Examples.md#exercise-02--cut-a-centred-through-hole).
+[Need ideas for what to try next?](../Prompt_Examples.md#exercise-02--cut-a-centred-through-hole).
