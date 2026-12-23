@@ -45,9 +45,8 @@ If you do not already have Solid Edge installed, follow the [Solid Edge download
 
 - [Claude Desktop — Windows setup](Claude_Setup.md)
 - [ChatGPT Desktop — Windows setup](ChatGPT_Desktop_Setup.md)
-- [Gemini CLI — Windows setup](Gemini_CLI_Setup.md)
 
-These guides use the local Solid Edge MCP server over STDIO. Gemini CLI is not the same as the Gemini website. Check that your chosen client and account support the required MCP connection method.
+These guides use the local Solid Edge MCP server over STDIO. Check that your chosen client and account support the required MCP connection method.
 
 ## 6. Confirm the connection
 
