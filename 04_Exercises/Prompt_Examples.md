@@ -1,6 +1,8 @@
-# Prompt Examples
+# Need Ideas for What to Do Next?
 
-Use this file when you want ideas for starting or developing an exercise. The prompts are examples, not a script to follow. Try your own wording, ask questions and decide what you want to change.
+Use this guide when you are unsure what to ask your LLM after starting an exercise. The prompts are optional ideas to help you explore the design, improve a feature or investigate something you have not considered.
+
+You do not need to use every prompt or follow them in order. Choose one that interests you, change it to suit your design, or ask your own question.
 
 ---
 
@@ -8,23 +10,27 @@ Use this file when you want ideas for starting or developing an exercise. The pr
 
 ### Exercise 01 — Sketch and Extrude a Block
 
-> Create a new part. On the Top plane, sketch a rectangle that is 100 mm long and 50 mm wide. Extrude it 20 mm to create a solid block.
+- What happens if I change the extrusion height?
+- Can I change the rectangle's dimensions?
+- What other shapes could I create using an extrusion?
 
 ### Exercise 02 — Cut a Centred Through-Hole
 
-> On the top face of this block, create a circular cut at the centre. The hole diameter should be 20 mm and it must go completely through the block.
+- Can I change this through-hole into a blind hole?
+- What happens if I change the hole diameter?
+- How can I position more than one hole?
 
 ### Exercise 03 — Fillet and Chamfer Edges
 
-> Apply a 2 mm fillet to all suitable edges of this block.
-
-> Apply a 2 mm chamfer to all suitable edges of this block.
-
-Try each operation on a separate copy of the original block.
+- What is the difference between a fillet and a chamfer?
+- Can I apply the feature to only selected edges?
+- How does changing the radius or chamfer size affect the part?
 
 ### Exercise 04 — Create and Pattern Holes
 
-> Create an 8 mm diameter hole, 20 mm deep, on the top face. Then create a rectangular pattern with 10 instances in total. Keep the holes evenly spaced and within the top face.
+- Can I change the number of holes or their spacing?
+- Could a circular pattern work better for this part?
+- Where might repeated holes be useful in a real product?
 
 ---
 
@@ -32,76 +38,60 @@ Try each operation on a separate copy of the original block.
 
 ### Project 01 — Design a Cup
 
-Start with a simple cup, then explore changes that improve comfort and usability.
+If you have created the basic cup, consider its comfort and usability.
 
-> Create a reusable cup with a flat base, hollow body and comfortable rim.
-
-> Continue working on the cup we created earlier. I want it to have a comfortable material for people to hold, suitable for handling both hot and cold liquids.
-
-> The handle of the mug looks unusual in terms of the rounding of the corners. Please round the edges to make the handle look smoothly connected to the main body. I'm also unsure if the sleeves are stable enough to prevent them from becoming loose. I also want you to add a coaster at the bottom of the mug.
+- What material would be suitable for holding hot and cold drinks?
+- Would a handle, sleeve or coaster improve the design?
+- How can the handle connect smoothly and securely to the cup?
 
 ### Project 02 — Design a Water Bottle
 
-> Help me model a water bottle with a hollow body, narrow neck and separate screw cap.
-
-Explore its capacity, grip, carrying loop, ease of cleaning and how the cap fits and seals.
+- How could I make the bottle easier to carry or grip?
+- How should the cap fit and seal against the neck?
+- Would a carrying loop or grip grooves be useful?
+- How can the bottle be made easier to clean and refill?
 
 ### Project 03 — Design a Computer Mouse
 
-> Help me create a computer mouse with a top shell, bottom shell, scroll wheel and button divisions.
-
-Explore the shape, ergonomics, internal component layout and how the two shell halves connect.
+- Does the shape fit a user's hand comfortably?
+- Where should the buttons and scroll wheel be placed?
+- How could the top and bottom shells connect?
+- What internal components might need space inside the mouse?
 
 ### Project 04 — Design a Desk Lamp
 
-The following are example prompts adapted from an iterative desk-lamp design. You can start with the first idea and choose which improvements matter to you.
+Consider how the lamp could become more useful and easier to operate.
 
-> Create a simple, modern desk lamp with a base, an adjustable neck and a lamp head.
-
-Possible follow-up prompts:
-
-> Add internal cable routing and a foldable, adjustable neck.
-
-> Add a push on/off switch and a brightness dial.
-
-> Add non-slip pads underneath the base, and show the lamp in another position illuminating an open book.
-
-> Explore a realistic USB-C connector and how the cable connects to the lamp.
-
-> Make sure the cable is connected properly and routed through the lamp.
-
-> Show the lamp in a darker room with the bulb switched on.
-
-Use the model to decide what to ask next. You do not need to add every feature.
+- Could the neck fold, bend or rotate? Where would the joints go?
+- How could the lamp head be adjusted to direct light?
+- Would an on/off switch or brightness dial be useful?
+- How could the cable be routed neatly through the lamp?
+- Would non-slip pads make the base more stable?
+- What would the lamp look like when illuminating a desk or open book?
+- How should the lamp's parts connect and move without colliding?
 
 ### Project 05 — Design a Water-Tank Platform
 
-The original project explored a large water tank, access platform, stairs, railings and additional features. These selected prompts show some of the design refinements.
+Think about the whole assembly and how it could be improved for practical use.
 
-**Improve connections and bends**
+**Connections and geometry**
+- Are the stair poles and railings securely connected?
+- Are the elbow bends smooth, continuous and properly trimmed?
+- Are there gaps or unfinished joints?
 
-> Every corner of the railings and pipes, please make an elbow for it.
+**Reviewing the design**
+- Does every pipe or feature serve a purpose?
+- Are there unnecessary components that could be removed?
+- How can open entry points be protected against insects?
+- Can people access and maintain the tank safely?
 
-> Fix the lower gate rail connection with the tall post. It is still not clean. After adding the elbow, trim the extra portions.
-
-> The stairway poles are not connected securely, and the elbow curves are not smooth. I want clean, secure connections with smooth bends, not gaps or unfinished joints.
-
-> Make sure the elbows are made from the same material as the railings or poles they connect to. Do the same sweep at the top.
-
-**Review and simplify**
-
-> Can you review the water tank itself? If there are unnecessary pipes or features, remove them. Tell me the purpose of each feature. For anything you are unsure about, leave it in and list it for review.
-
-> Be cautious of mosquitoes and flying insects getting in. Remove anything that creates an open entry into the tank. We can also remove the internal void. I noticed a toe board on the platform that seems to serve no purpose and overlaps the platform, so remove it. If the tank cannot be edited, make an improved version.
-
-**Add useful features**
-
-> I want lighting so people can see. Spread it across six lights on the roof, then add wiring and connect it to solar panels. Give the different features suitable colours to distinguish their functions.
-
-> The solar panels need a supporting structure, and the wires need a waterproof cover.
+**Adding useful features**
+- Would lighting improve visibility around the platform?
+- Could solar panels provide power for the lights?
+- How should the panels be supported and the wiring protected from weather?
 
 ---
 
-## A reminder
+## Remember
 
-You do not need to copy these prompts or use them all. Start with what you know, inspect the result, ask about what you do not know, and build towards what you imagine.
+These prompts are here when you need inspiration, not to tell you what to do. You can also ask the LLM to explain a feature, suggest alternatives or help you think of questions. Choose what makes sense for your design and keep exploring.
