@@ -10,4 +10,4 @@ Design a bottle with a hollow body, narrow neck and screw cap. Decide its capaci
 
 How could you make the bottle easier to carry, refill, clean or grip?
 
-[See example prompts](../Prompt_Examples.md#project-02--design-a-water-bottle).
+[Need ideas for what to try next?](../Prompt_Examples.md#project-02--design-a-water-bottle).
