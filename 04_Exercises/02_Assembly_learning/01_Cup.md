@@ -19,4 +19,4 @@ Create the cup body and hollow its interior. Check the overall dimensions, wall 
 
 **Improve it:** Add a handle, sleeve or coaster.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#project-01--design-a-cup).
+[Need ideas for what to try next?](../Guiding_Prompts.md#project-01--design-a-cup).
