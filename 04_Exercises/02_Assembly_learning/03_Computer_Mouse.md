@@ -10,4 +10,4 @@ Design a mouse with a top shell, bottom shell, scroll wheel and button divisions
 
 How could the shape better fit a user's hand? What other features would improve its usability?
 
-[See example prompts](../Prompt_Examples.md#project-03--design-a-computer-mouse).
+[Need ideas for what to try next?](../Prompt_Examples.md#project-03--design-a-computer-mouse).
