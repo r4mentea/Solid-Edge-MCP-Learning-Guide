@@ -1,17 +1,25 @@
 # Exercise 02 — Cut a Centred Through-Hole
 
-**Goal:** Remove material from an existing part.
+**Goal:** Modify an existing part by removing material.
+
+## Before you start
+
+Open a copy of the block from Exercise 01. Keep your original block unchanged.
 
 ## Challenge
 
-Using a copy of your block from Exercise 01, create a **20 mm diameter hole** through the centre of the top face.
+Create a **20 mm diameter hole** through the centre of the block's top face.
 
-## Check your result
+## Design questions
 
-- Is the hole centred?
-- Does it pass through the full block?
-- Are the outer dimensions unchanged?
+- How can you locate the centre of the top face?
+- How is a through-hole different from a blind hole?
+- What happens to the part when material is removed?
 
-**Think about it:** How is a through-hole different from a blind hole?
+## Build and check
+
+Create a circular sketch on the top face and cut through the full block. Check that the hole is centred, has the correct diameter and does not change the block's outer dimensions.
+
+**Improve it:** Try a different hole diameter or position.
 
 [Need ideas for what to try next?](../Prompt_Examples.md#exercise-02--cut-a-centred-through-hole).
