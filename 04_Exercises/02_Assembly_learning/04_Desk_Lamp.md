@@ -21,4 +21,4 @@ Model the base, arm and head as separate parts, then assemble them. Check alignm
 
 **Important:** A CAD model with electrical details does not prove that the lamp is electrically functional or safe.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#project-04--design-a-desk-lamp).
+[Need ideas for what to try next?](../Guiding_Prompts.md#project-04--design-a-desk-lamp).
