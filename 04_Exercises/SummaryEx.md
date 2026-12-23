@@ -7,4 +7,4 @@ This folder contains short activities for practising Solid Edge MCP.
 
 Start with each challenge, experiment with your own prompts and inspect the result in Solid Edge.
 
-If you are unsure what to try next, use the [Guiding Prompts](Prompt_Examples.md) for ideas. Adapt them to your design or use them to think of your own questions.
+If you are unsure what to try next, use the [Guiding Prompts](Guiding_Prompts.md) for ideas. Adapt them to your design or use them to think of your own questions.
