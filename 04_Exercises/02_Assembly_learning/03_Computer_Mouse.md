@@ -1,13 +1,22 @@
 # Project 03 — Design a Computer Mouse
 
-**Goal:** Create an ergonomic mouse with separate components.
+**Goal:** Create an ergonomic outer mouse shape with a basic internal layout.
 
 ## Challenge
 
-Design a mouse with a top shell, bottom shell, scroll wheel and button divisions. Consider how the parts connect and where internal components could fit.
+Ask your LLM to help create a mouse-shaped enclosure with a top shell, bottom shell, scroll wheel opening and button divisions.
 
-## Explore further
+## Design questions
 
-How could the shape better fit a user's hand? What other features would improve its usability?
+- Does the shape fit the user's hand?
+- Where should the buttons and scroll wheel sit?
+- How will the two shell halves connect?
+- Is there enough internal space for electronic components?
+
+## Build and check
+
+Start with the outer form, then create separate shell parts and simple internal placeholders. Check alignment, wall thickness and assembly clearances.
+
+**Improve it:** Add a cable opening or side buttons.
 
 [Need ideas for what to try next?](../Prompt_Examples.md#project-03--design-a-computer-mouse).
