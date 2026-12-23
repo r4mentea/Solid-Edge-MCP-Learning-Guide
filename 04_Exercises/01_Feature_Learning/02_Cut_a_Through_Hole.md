@@ -22,4 +22,4 @@ Create a circular sketch on the top face and cut through the full block. Check t
 
 **Improve it:** Try a different hole diameter or position.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#exercise-02--cut-a-centred-through-hole).
+[Need ideas for what to try next?](../Guiding_Prompts.md#exercise-02--cut-a-centred-through-hole).
