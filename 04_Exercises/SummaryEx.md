@@ -1,17 +1,10 @@
 # Summary — Exercises
 
-This folder contains practical activities for applying Solid Edge MCP.
+This folder contains short activities for practising Solid Edge MCP.
 
-It is divided into two learning areas:
+- **[Feature Learning](01_Feature_Learning/SummaryFL.md)** — explore individual modelling operations.
+- **[Assembly Learning](02_Assembly_learning/SummaryAL.md)** — create products from separate components.
 
-- **01_Feature_Learning/** — short exercises that introduce individual CAD operations, such as sketching, extrusion, holes, fillets and patterns.
-- **02_Assembly_learning/** — challenges that combine components and explore how separate parts fit and work together.
+Start with each challenge, experiment with your own prompts and inspect the result in Solid Edge.
 
-## How to use these exercises
-
-1. Connect your LLM to the Solid Edge MCP server.
-2. Open a new test part or assembly.
-3. Read the challenge and prompt the LLM with your design requirements.
-4. Inspect the result in Solid Edge and ask for changes where needed.
-
-These exercises are intended for learning through prompting and model inspection. The assembly challenges are starter activities, not verified finished designs. Always check the actual geometry and assembly in Solid Edge.
+For additional prompt ideas, see the [Prompt Examples](Prompt_Examples.md). These are references, not instructions you must follow.
