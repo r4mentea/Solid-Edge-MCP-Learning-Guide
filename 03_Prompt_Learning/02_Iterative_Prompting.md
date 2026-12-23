@@ -52,6 +52,22 @@ For a larger design, check each stage before continuing:
 - Components placed and fit checked.
 - Final model reviewed and saved.
 
+## 6. Use tokens efficiently
+
+Good iterative prompting can also reduce the number of tokens used during a design conversation. The aim is not to make every prompt as short as possible. It is to avoid sending information the LLM does not need.
+
+- **Build on the conversation:** Refer to the existing model and earlier decisions instead of repeating the full design description.
+- **Be focused:** Ask for the specific change, explanation or check you need. Avoid requesting long explanations when a short answer is enough.
+- **Group related changes when appropriate:** If several small changes are clear and belong together, request them in one instruction. Keep unrelated or risky operations separate so you can inspect the result.
+- **Avoid unnecessary repetition:** If an operation has failed, understand the error before asking the LLM to try again. Do not repeatedly request the same action without changing anything.
+- **Request checks when they matter:** Ask the LLM to inspect or report on the model when the result needs verification, rather than asking for repeated status updates that add no useful information.
+
+A shorter prompt does not automatically use fewer tokens. A prompt may be brief but trigger several MCP tool calls, while a longer instruction may allow related work to be completed together. The number of tokens also depends on the LLM, the MCP tools involved and the information returned by those tools.
+
+**How to check token usage:** Where your LLM platform provides token or usage statistics, compare similar tasks using the same model and requirements. Look at both input and output tokens, not just the number of messages. Some platforms do not show the full token cost of MCP tool calls, so treat displayed figures as an estimate when the tool-call usage is not included.
+
+**Remember:** Your goal is not to minimise tokens at the expense of a good model. Use enough detail to make the intended change clear, then inspect and verify the result.
+
 ## Real example: Developing a streetlight pole
 
 This example is based on a real sequence of prompts used with Claude and the Solid Edge MCP server. The user's prompts are kept informal to show how a real design conversation can develop. Claude's questions and suggestions are shown separately so you can see how the AI can help guide the next step.
