@@ -18,4 +18,4 @@ Create the 2D rectangle, then extrude it into a solid. Check that the final bloc
 
 **Improve it:** Change the block's dimensions or extrusion height and compare the results.
 
-[Need ideas for what to try next?](../Prompt_Examples.md#exercise-01--sketch-and-extrude-a-block).
+[Need ideas for what to try next?](../Guiding_Prompts.md#exercise-01--sketch-and-extrude-a-block).
