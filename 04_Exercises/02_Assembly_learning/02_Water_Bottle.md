@@ -1,20 +1,13 @@
 # Project 02 — Design a Water Bottle
 
-**Goal:** Create a bottle body with a neck and cap.
+**Goal:** Create a bottle with a separate cap.
 
 ## Challenge
 
-Ask your LLM to help model a water bottle with a hollow body, narrow neck and separate screw cap.
+Design a bottle with a hollow body, narrow neck and screw cap. Decide its capacity, shape and how the cap should fit and seal.
 
-## Design questions
+## Explore further
 
-- What volume should it hold?
-- Can the bottle stand upright without tipping?
-- Is the opening wide enough to clean and refill?
-- How will the cap attach and seal?
+How could you make the bottle easier to carry, refill, clean or grip?
 
-## Build and check
-
-Plan the bottle profile, create the body, hollow the inside and model the cap as a separate part. Check fit and clearance between the cap and neck.
-
-**Improve it:** Add grip grooves or a carrying loop.
+[See example prompts](../Prompt_Examples.md#project-02--design-a-water-bottle).
