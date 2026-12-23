@@ -15,4 +15,4 @@ On a copy of your block, create an **8 mm diameter, 20 mm deep hole**, then patt
 
 **Think about it:** Where could a repeated-hole pattern be useful?
 
-[See example prompts](../Prompt_Examples.md#exercise-04--create-and-pattern-holes).
+[Need ideas for what to try next?](../Prompt_Examples.md#exercise-04--create-and-pattern-holes).
