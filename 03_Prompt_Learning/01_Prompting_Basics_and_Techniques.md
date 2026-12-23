@@ -1,6 +1,6 @@
 # Prompting Basics: Starting and Continuing a Conversation
 
-**Goal:** Learn how to start a useful conversation with an LLM, understand its response and decide what to do before sending your next prompt.
+**Goal:** Learn how to start a conversation with an LLM, understand its response and decide what to do next.
 
 You do not need to know exactly what to build before you begin. Start with what you know and use the conversation to explore the rest.
 
@@ -8,7 +8,7 @@ You do not need to know exactly what to build before you begin. Start with what 
 
 Tell the LLM what you want to create or explore. Your first prompt can be simple:
 
-> make a street light
+> make a desk lamp
 
 You can add more information if you already know what you want, but do not let the pressure to write a perfect prompt stop you from starting.
 
@@ -28,24 +28,29 @@ Do not rely only on the LLM's description. Check the actual CAD model as well.
 
 ## 3. Decide what to do before your next prompt
 
-You have several options. You do not always need to ask for another modelling change immediately.
+Sending another modelling instruction is not always the best next step. First, decide what would help you move forward.
+
+You could:
 
 - **Ask a question:** Find out what a feature is for or why it was created.
 - **Explore an idea:** Ask about alternatives or possible improvements.
-- **Request an explanation:** Ask the LLM to explain a result in simpler terms.
-- **Check a reference:** Look for an image, drawing, specification or other information that helps clarify your idea.
-- **Make a decision:** Choose what you want to keep, remove, change or investigate.
-- **Give it more thought:** Decide what you actually want before asking the LLM to modify the model.
+- **Request an explanation:** Ask the LLM to explain something in simpler terms.
+- **Check a reference:** Look for images, drawings, specifications or other information.
+- **Think and decide:** Choose what you want to keep, remove, change or investigate.
 
-For example:
+### Example: Discovering what you want
 
-> What is the rectangular feature at the bottom of the pole for?
+1. **Start:** You prompt, "Make a desk lamp."
+2. **Inspect:** The LLM creates a lamp. When you look at it in Solid Edge, you notice that its neck is fixed.
+3. **Explore:** You could ask, "Can the neck be adjusted?" or "What are some ways to make a desk lamp adjustable?"
+4. **Consider:** You look at reference images and decide that a foldable neck would suit your idea.
+5. **Continue:** You ask the LLM to modify the lamp to include a foldable neck.
 
-> What are some other ways to design the base?
+You did not need to know about adjustable lamp designs before starting. You discovered a possibility by looking at the first result, asking questions and deciding what you wanted.
 
-The LLM can suggest options, but you decide which direction to take.
+The LLM can suggest options, but you decide which direction to take. Sometimes the best next step is to ask, research or think—not to modify the model immediately.
 
-## 4. Continue the conversation
+## 4. Continue the conversation without repeating everything
 
 Treat prompting as an ongoing conversation rather than a series of unrelated instructions.
 
@@ -55,15 +60,9 @@ If the LLM has already created a streetlight pole, you can say:
 
 You do not need to describe the entire streetlight again if the earlier context is still clear.
 
-However, repeat important information when:
-- The LLM has misunderstood a requirement.
-- A detail is important to the next change.
-- The conversation has become long and the earlier instruction may no longer be clear.
-- You need to correct an assumption.
+Repeat important information when the LLM has misunderstood a requirement, a detail is critical to the next change, or the conversation has become long enough that earlier instructions may no longer be clear.
 
-A short reference to the existing model is usually enough when the context is clear.
-
-## 5. Add detail when you know what matters
+## 5. Add detail as your understanding grows
 
 As your idea becomes clearer, give the LLM more specific instructions.
 
@@ -107,22 +106,12 @@ Expected result:
 
 ## Quick checklist
 
-Before sending your next prompt, consider:
+Before continuing, ask yourself:
 
-- Have I checked the LLM's response and the model in Solid Edge?
-- Do I understand what was created?
-- Would a question or reference help me?
-- Have I decided what I want to do next?
-- Is there an important detail I need to explain?
+- Have I checked the model and understood the result?
+- Would a question, reference or a little more thought help?
+- Do I know what I want to do next?
 
 You do not need to know every answer. If you are unsure, ask the LLM to help you explore.
 
-## Try it yourself
-
-Start with a simple request such as:
-
-> make a desk lamp
-
-After the first response, do not immediately ask for another modelling change. Inspect the result in Solid Edge, ask the LLM two questions about the design, and then decide what you want to do next.
-
-**Remember:** Start with what you know, ask about what you do not know, and use what you learn to guide the conversation.
+**Remember:** Start with what you know, ask about what you do not know, and build towards what you imagine.
