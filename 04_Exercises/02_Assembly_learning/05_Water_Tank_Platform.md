@@ -12,4 +12,4 @@ Consider secure connections, smooth bends, unnecessary components, insect protec
 
 **Important:** A CAD model does not prove structural safety, watertightness or hygienic suitability. Real calculations, applicable standards and qualified engineering review are required before construction.
 
-[See example prompts](../Prompt_Examples.md#project-05--design-a-water-tank-platform).
+[Need ideas for what to try next?](../Prompt_Examples.md#project-05--design-a-water-tank-platform).
