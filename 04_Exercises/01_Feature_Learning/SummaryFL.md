@@ -1,6 +1,6 @@
 # Summary — Feature Learning
 
-This folder contains short, focused exercises for learning individual Solid Edge modelling features with MCP.
+Practise individual Solid Edge modelling operations with MCP.
 
 ## Exercises
 
@@ -9,6 +9,4 @@ This folder contains short, focused exercises for learning individual Solid Edge
 3. [Apply fillets and chamfers](03_Fillet_and_Chamfer.md)
 4. [Create and pattern holes](04_Hole_Pattern.md)
 
-Each exercise introduces an operation, provides a prompt to try with your LLM, and includes checks for inspecting the result in Solid Edge.
-
-The exercises are based on operations previously tested in Solid Edge 2026. A successful tool response alone does not prove the geometry is correct.
+Try each challenge, then inspect the geometry in Solid Edge. Use the [Prompt Examples](../Prompt_Examples.md) for optional starting points.
