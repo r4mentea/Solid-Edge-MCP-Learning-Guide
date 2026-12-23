@@ -53,9 +53,7 @@ Example prompts:
 
 > Be cautious of mosquitoes and flying insects getting in. Remove anything that creates an open entry into the tank. We can also remove the internal void. I noticed a toe board on the platform that seems to serve no purpose and overlaps the platform, so remove it. If the tank cannot be edited, make an improved version.
 
-> Sorry, let me clarify: by openings, I mean openings that are actually open, not closed features.
-
-Check what the LLM identifies before accepting changes. Distinguish between an open entry and a closed feature; do not remove something simply because it looks like an opening in the model. Preventing insect entry does not by itself prove that a tank is hygienic, sealed or suitable for storing water.
+Check what the LLM identifies before accepting changes. Review which features create actual entry points and which are closed or sealed. Preventing insect entry does not by itself prove that a tank is hygienic, sealed or suitable for storing water.
 
 ### 4. Add functional features
 
@@ -85,4 +83,3 @@ Look at the whole design rather than only the latest feature. Ask the LLM to hel
 ## What you should learn
 
 A design is more than a collection of components. The parts must connect properly, serve a purpose and work together. You can improve a model by questioning its details, removing unnecessary features and considering how people will use and maintain it.
-
