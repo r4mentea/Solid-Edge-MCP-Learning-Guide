@@ -72,10 +72,4 @@ You can still use Solid Edge Simulation directly in the Solid Edge application. 
 
 **Remember:** Creating or modifying a 3D model is not the same as validating its engineering performance. A model generated through MCP is not automatically simulation-tested or verified.
 
-## 7. Knowledge checkpoint
-
-1. What is an MCP tool?
-2. What does Python do between the LLM and Solid Edge?
-3. What is COM used for?
-
 **Remember:** the LLM chooses and requests a tool, Python runs the automation logic, and Solid Edge performs the CAD operation.
