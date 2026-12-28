@@ -33,6 +33,24 @@ In this project, MCP provides a structured way for an LLM application to discove
 | COM / pywin32 | Windows technology and Python bindings used by this implementation to communicate with Solid Edge. |
 | Solid Edge API | The application programming interface through which supported Solid Edge operations can be accessed. |
 
+### A simple analogy: asking a workshop to do a job
+
+Imagine asking a workshop to make something for you. You explain what you need, the workshop coordinator works out the request, and a communication desk passes it to the specialist team. The team can then use the services available in that workshop.
+
+The parts of the MCP connection have similar roles:
+
+| MCP concept | Workshop analogy |
+|---|---|
+| **LLM** | The coordinator who understands your request and works out what needs to happen. |
+| **MCP host** | The workspace where you talk to the coordinator, such as Claude Desktop. |
+| **MCP client** | The communication desk inside that workspace that sends and receives MCP messages. |
+| **MCP protocol** | The agreed rules and format used to communicate. |
+| **MCP server** | The specialist workshop that makes certain services available. |
+| **MCP tools** | The individual services the workshop can perform, such as creating a sketch or checking model information. |
+| **Solid Edge** | The actual CAD workbench where the model is created or changed. |
+
+This is only an analogy to help you picture the roles. In the actual setup, the host contains the MCP client, and the client communicates with the server using the MCP protocol.
+
 **Keep these ideas separate:** MCP is the communication protocol. The MCP server is the program that implements the server side of that protocol. Python is used to write the server and its automation functions. Solid Edge is the CAD application being controlled.
 
 ## 2. Why use MCP with Solid Edge?
