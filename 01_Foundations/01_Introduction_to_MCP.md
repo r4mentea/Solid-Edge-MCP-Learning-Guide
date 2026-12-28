@@ -79,14 +79,14 @@ The illustration below shows the main components and how they connect.
 ### What each component does
 
 1. **User:** describes the intended design operation.
-2. **MCP host:** provides the conversation interface and uses its AI to interpret the request.
+2. **MCP host:** provides the conversation interface and uses its LLM to interpret the request.
 3. **MCP client:** manages MCP communication with the server.
 4. **MCP server:** makes supported Solid Edge operations available as tools.
 5. **Python automation functions:** contain the instructions for carrying out each operation.
 6. **COM / pywin32:** provides the Windows automation connection used by this implementation.
 7. **Solid Edge:** receives supported API operations and changes or reports on the CAD document.
 
-The AI does not directly draw geometry. It requests available tools; the server's implementation carries out the work through Solid Edge's automation interface.
+The LLM does not directly draw geometry. It interprets the request and calls available tools; the server's implementation carries out the work through Solid Edge's automation interface.
 
 ## 4. What happens when you make a CAD request?
 
@@ -98,7 +98,7 @@ This is a simplified example. The exact tools and number of calls depend on the 
 
 ![Request journey: from chat message to CAD result](../charts/02_Request_to_CAD_Action.svg)
 
-The AI may need several tool calls—for example, to create a sketch, add geometry, close the sketch and create an extrusion. A successful tool response is not proof that the final model is correct. Inspect the geometry in Solid Edge.
+The LLM may need several tool calls—for example, to create a sketch, add geometry, close the sketch and create an extrusion. A successful tool response is not proof that the final model is correct. Inspect the geometry in Solid Edge.
 
 ## 5. MCP-assisted CAD versus traditional CAD
 
