@@ -20,7 +20,7 @@ Other access options:
 
 Before downloading, check that your computer meets the requirements for the Solid Edge version you plan to install.
 
-### Solid Edge 2026 system requirements
+### Solid Edge system requirements
 
 | Specification | Minimum | Recommended |
 |---|---|---|
