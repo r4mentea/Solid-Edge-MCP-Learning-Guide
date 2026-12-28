@@ -4,9 +4,7 @@
 
 A CAD model can look convincing without being functional, safe or legal to use. Engineers do more than create shapes: they understand the problem, make decisions using evidence, and test whether the solution works.
 
-**Analogy:** A 3D model of a chair can look comfortable and sturdy on screen, but that does not prove it can safely support a person. The model is like a drawing of the idea; verification is the checking, calculation or testing that provides evidence it will work. The same principle applies to engineering designs made with MCP.
-
-
+undefined
 ## 1. Understand the problem and its purpose
 
 Keep asking questions until you can explain the purpose and prove that the design can meet it.
