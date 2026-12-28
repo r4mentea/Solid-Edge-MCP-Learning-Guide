@@ -12,6 +12,7 @@ Designed for beginners, engineering students and engineers who want to understan
 | 2. Setup and connection | Install the required software and connect an LLM client | Establish a working local connection |
 | 3. Prompt learning | Start conversations, refine models and question design decisions | Communicate ideas and develop them through iteration |
 | 4. Exercises | Practise CAD features and create multi-part designs | Apply MCP to practical modelling and assembly challenges |
+| 5. Limitations | Learn about issues observed during Solid Edge MCP testing | Know what to watch out for when using certain operations |
 
 > **Our learning principle:** Start with what you know, ask about what you don't know, and build towards what you imagine.
 
@@ -41,6 +42,9 @@ These guides use a local MCP server over STDIO. The available connection methods
 - [Assembly Learning](04_Exercises/02_Assembly_learning/SummaryAL.md) — explore products made from separate parts.
 - [Guiding Prompts](04_Exercises/Guiding_Prompts.md) — optional ideas to help you explore each exercise.
 
+### 5. Limitations
+- [Known Limitations](05_Limitations/Known_Limitations.md) — review issues observed during testing and what to take note of.
+
 ## Important notes
 
 - The LLM does not directly create geometry. It requests operations through tools made available by the MCP server.
@@ -59,6 +63,7 @@ These guides use a local MCP server over STDIO. The available connection methods
 - `04_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
 - `04_Exercises/02_Assembly_learning/` — product and engineering assembly exercises.
 - `04_Exercises/Guiding_Prompts.md` — optional prompt ideas for the exercises.
+- `05_Limitations/` — known issues observed while using the Solid Edge MCP server.
 - `charts/` — SVG diagrams used throughout the learning materials.
 
-Testing records, errors, known limitations and internal improvement tracking are maintained separately in a private repository.
+Detailed testing records and internal improvement tracking are maintained separately in a private repository.
