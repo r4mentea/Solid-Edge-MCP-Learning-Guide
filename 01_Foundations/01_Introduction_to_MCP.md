@@ -61,6 +61,16 @@ The aim is not to write the perfect prompt on the first attempt. It is to use th
 
 **Remember:** You can start with limited knowledge. Your questions, observations and design decisions are part of the learning process.
 
+## See MCP in action
+
+Before looking at the technical details, watch this short demonstration of Solid Edge MCP being used through Claude.
+
+<video src="https://raw.githubusercontent.com/r4mentea/Solid-Edge-MCP-Learning-Guide/main/charts/door_handle_guide.mp4" controls width="100%"></video>
+
+In this example, a natural-language request is used to plan and create door-handle components, add the required hardware to an assembly, and check the result in Solid Edge. It gives you an idea of what you will learn to do as you work through this hub.
+
+The video is a demonstration of one workflow, not a promise that every design task can be automated in the same way. Available operations depend on the MCP server's tools and the model being worked on.
+
 ## 3. Understanding the architecture
 
 The illustration below shows the main components and how they connect.
