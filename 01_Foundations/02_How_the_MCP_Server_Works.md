@@ -14,6 +14,9 @@ Instead of repeating the full connection journey from Module 01, this view looks
 
 A **tool** is a function the LLM can request.
 
+**Analogy:** Think of a tool as one service on a workshop's service menu. One service might create a sketch; another might inspect a document. The LLM can request a listed service, but it cannot request an operation the server does not provide.
+
+
 For example, the Solid Edge server provides sketch tools such as `draw`. The tool receives the requested shape and coordinates, then passes the work to the Python sketch manager.
 
 A simplified example:
@@ -30,6 +33,9 @@ This is a simplified teaching example. The actual server supports more shapes an
 
 The server uses FastMCP to register its tools. The project groups tool functions by task, such as sketching, documents and assemblies.
 
+**Analogy:** Registering a tool is like adding a service to the workshop's menu. The service may exist as a Python function, but registration makes it available for the MCP server to offer to the client.
+
+
 For example, the actual sketching module registers its tools like this:
 
 ```python
@@ -41,6 +47,15 @@ The registration helper also makes sure tool calls run on the server's COM worke
 ## 4. How does Python reach Solid Edge?
 
 The server uses **COM automation** through the Python package `pywin32`.
+
+A useful way to picture the connection is:
+
+- **Solid Edge API:** the official set of controls that software can use to ask Solid Edge to perform supported actions. Think of it as the control panel for the application.
+- **COM:** the Windows communication technology this implementation uses to reach those controls. Think of it as the connection bridge between the Python program and Solid Edge.
+- **pywin32:** the Python package that lets the server use Windows COM features. Think of it as an adapter that lets Python work with that bridge.
+
+These comparisons are simplified. COM is a Windows software component technology, not a physical cable, and the API is a software interface, not a graphical control panel.
+
 
 When connecting, it first tries to attach to an existing Solid Edge session. If needed, it can start a new one.
 
