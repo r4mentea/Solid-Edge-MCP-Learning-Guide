@@ -103,13 +103,6 @@ Finish with the most important questions to answer before CAD modelling.
 ```
 
 Do not accept an answer just because it sounds confident. Check the sources, challenge assumptions and ask follow-up questions.
-## Knowledge checkpoint
-
-1. What is the difference between a design that looks correct and one that has been shown to work?
-2. Why should you identify requirements before modelling?
-3. Why might two similar products have different regulatory requirements?
-4. What evidence would you need before trusting your design?
-
 **Try it:** Choose one of the engineering exercises in this repository. Before modelling, use the What–Why–How questions to identify its purpose, requirements, possible risks, relevant standards and the checks needed to validate it.
 
 **Engineering mindset:** Do not only ask the LLM to make something. Ask it to help you understand why the design should work, how you can prove it, and what you need to check next.
