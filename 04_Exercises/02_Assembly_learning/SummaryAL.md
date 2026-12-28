@@ -4,11 +4,13 @@ Explore how separate parts can be combined into useful products and engineering 
 
 ## Starter projects
 
-- [Design a cup](01_Cup.md)
-- [Design a water bottle](02_Water_Bottle.md)
-- [Design a computer mouse](03_Computer_Mouse.md)
-- [Design a desk lamp](04_Desk_Lamp.md)
-- [Design a water-tank platform](05_Water_Tank_Platform.md)
+| Project | What you will explore |
+|---|---|
+| [Design a cup](01_Cup.md) | Basic product shape, capacity and handling comfort. |
+| [Design a water bottle](02_Water_Bottle.md) | Separate parts, cap fit and sealing considerations. |
+| [Design a computer mouse](03_Computer_Mouse.md) | Ergonomic shape, enclosure design and internal space. |
+| [Design a desk lamp](04_Desk_Lamp.md) | Separate components, adjustable movement and cable routing. |
+| [Design a water-tank platform](05_Water_Tank_Platform.md) | Larger assemblies, support layout and maintenance access. |
 
 Start with the challenge, then decide what to add or change as you work. Inspect the parts, connections, fit and clearances in Solid Edge.
 
