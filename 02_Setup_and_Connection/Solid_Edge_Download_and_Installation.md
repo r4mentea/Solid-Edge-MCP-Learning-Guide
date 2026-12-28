@@ -30,10 +30,10 @@ Before downloading, check that your computer meets the requirements for the Soli
 | Display resolution | 1920 × 1080 | 1920 × 1080 |
 | Video RAM | — | 2 GB or more |
 
-**Important:**
+*These specifications are based on Siemens' published Solid Edge 2026 requirements. Requirements may change between releases.*
+
 - Windows Home Edition is not supported.
-- These figures are for Solid Edge 2026. Requirements may differ between releases.
-- Check Siemens' [official system requirements](https://solidedge.siemens.com/en/resources/system-requirements/) for the version you intend to install.
+- Check Siemens' [latest system requirements](https://solidedge.siemens.com/en/resources/system-requirements/) for the version you intend to install.
 
 If you are using a company or school computer, check with IT before installing software.
 
