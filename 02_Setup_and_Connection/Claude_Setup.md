@@ -250,14 +250,9 @@ Open the file in **VS Code** (recommended) or Notepad. In VS Code, you can use *
 
 The configuration tells Claude which program to run and where the Solid Edge MCP project is stored.
 
-In the example below, you only need to replace these paths:
+**If this is a new or empty configuration file**, use the complete example below.
 
-- **uv.exe path:** Replace the example path after `"command"` with the full path you copied in Step 6.1.
-- **Project folder path:** Replace the example path after `"--directory"` with the location of your `SolidEdge-MCP` folder. If you followed this guide, it will normally be inside your Windows user's `GitHub` folder.
-
-Use forward slashes (`/`) in the JSON paths, as shown below.
-
-**If this is a new or empty configuration file**, use the complete example below. Replace `YOUR_NAME` with your Windows username and check both paths against your computer:
+Replace `YOUR_NAME` with the name of your Windows user folder. If you installed `uv` or cloned the MCP project in a different location, update those paths accordingly. Use forward slashes (`/`) in the JSON paths.
 
 ```json
 {
