@@ -18,7 +18,7 @@ By the end of this module, you should be able to:
 
 ## 1. What is MCP?
 
-**MCP** stands for **Model Context Protocol**. It is an open protocol that standardises how an AI application connects to external tools and sources of information.
+**MCP** stands for **Model Context Protocol**. It is an open protocol that standardises how an AI application connects to external tools and sources of information. Think of it as a translator between the AI and external tools.
 
 In this project, MCP provides a structured way for an LLM application to discover and call tools made available by the Solid Edge MCP server.
 
