@@ -2,8 +2,8 @@
 
 This folder contains short activities for practising Solid Edge MCP.
 
-- **[Feature Learning](01_Feature_Learning/SummaryFL.md)** — explore individual modelling operations.
-- **[Assembly Learning](02_Assembly_learning/SummaryAL.md)** — create products from separate components.
+- **[Feature Learning](01_Feature_Learning/SummaryFL.md)** — practise individual modelling operations, from creating a solid to adding repeated features.
+- **[Assembly Learning](02_Assembly_learning/SummaryAL.md)** — explore product design, separate components, fit and practical engineering considerations.
 
 Start with each challenge, experiment with your own prompts and inspect the result in Solid Edge.
 
