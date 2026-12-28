@@ -6,18 +6,34 @@ Already have the Windows desktop version of Designcenter Solid Edge 2025 or late
 
 ## 1. Choose how you will access Solid Edge
 
-Download Solid Edge only from Siemens or an authorised education/company source.
+**Recommended for personal learning:** If you do not already have a Solid Edge licence, consider starting with the [free trial](https://solidedge.siemens.com/en/try-now/). It gives you an opportunity to explore Solid Edge and follow the Learning Hub exercises before deciding whether you need a longer-term licence. Check the trial page for current eligibility, duration and conditions.
+
+Other access options:
 
 - **Company or existing licence:** Use the download provided through your organisation or Siemens account. If you cannot access the installer, contact your software administrator or Siemens support.
 - **Student or educator:** Check whether your school provides a Solid Edge student or education licence and download instructions.
 - **Personal learning:** Visit Siemens' [Free Software page](https://solidedge.siemens.com/en/free-software/) to review the available options, including the Community Edition.
-- **Trial:** Check the official [Solid Edge trial page](https://solidedge.siemens.com/en/try-now/) for current eligibility and download instructions.
 
 **Important:** Community Edition is intended for personal, non-commercial use and has file compatibility and drawing watermark limitations. Read the licence terms before choosing it. A trial or student licence may have different conditions.
 
 ## 2. Check your computer
 
-Before downloading, review the [official Solid Edge system requirements](https://solidedge.siemens.com/en/solutions/products/). Make sure your Windows version, memory and available storage meet the requirements for the release you plan to install.
+Before downloading, check that your computer meets the requirements for the Solid Edge version you plan to install.
+
+### Solid Edge 2026 system requirements
+
+| Specification | Minimum | Recommended |
+|---|---|---|
+| Windows | Windows 10/11 Pro or Enterprise (64-bit, while supported by Microsoft) | Windows 10/11 Pro or Enterprise (64-bit, while supported by Microsoft) |
+| RAM | 16 GB (commercial) / 8 GB (academic) | 32 GB or more |
+| Free storage | 12 GB | 12 GB or more |
+| Display resolution | 1920 × 1080 | 1920 × 1080 |
+| Video RAM | — | 2 GB or more |
+
+**Important:**
+- Windows Home Edition is not supported.
+- These figures are for Solid Edge 2026. Requirements may differ between releases.
+- Check Siemens' [official system requirements](https://solidedge.siemens.com/en/resources/system-requirements/) for the version you intend to install.
 
 If you are using a company or school computer, check with IT before installing software.
 
