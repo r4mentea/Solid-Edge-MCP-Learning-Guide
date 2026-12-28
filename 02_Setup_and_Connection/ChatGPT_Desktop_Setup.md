@@ -91,7 +91,7 @@ You should see a Git version number.
 
 ### 3.3 Optional: Install Visual Studio Code
 
-VS Code is an optional editor for viewing project files. You do not need it to run the setup commands. You can use Notepad or another text editor to view and edit configuration files instead.
+VS Code is an optional editor for viewing project files. You do not need it to run the setup commands. You can use Notepad or another text editor to view and edit configuration files instead, but it is **recommended** when checking for errors after editing the files.
 
 If you want to use VS Code:
 
