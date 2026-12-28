@@ -212,7 +212,7 @@ If uv sync fails, read the first error message carefully. Check Python, internet
 
 ## 6. Connect the server to Claude Desktop
 
-Claude Desktop needs to know how to start the local MCP server. This is configured in claude_desktop_config.json.
+Claude Desktop needs to know how to start the local MCP server. This is configured in a file named `claude_desktop_config.json`.
 
 ### 6.1 Find the full path to uv.exe
 
@@ -222,25 +222,42 @@ Open PowerShell and enter:
 where.exe uv
 ```
 
-Copy the path to uv.exe. For example, C:\\Users\\YourWindowsUsername\\.local\\bin\\uv.exe. Your actual path may differ.
+Copy the full path ending in `uv.exe`. For example:
 
-### 6.2 Open Claude Desktop's MCP configuration
+```text
+C:\Users\YourWindowsUsername\.local\bin\uv.exe
+```
+
+Your actual path may be different. Use the path shown on your computer.
+
+### 6.2 Find and open the configuration file
 
 1. Open Claude Desktop.
 2. Open **Settings**.
 3. In the older settings layout, select **Developer**, then choose **Edit Config**.
-4. If your version uses the newer layout, check **Settings → Desktop app → Manage** beside Extensions for local MCP server management. The labels can vary by version.
-5. If you cannot find **Edit Config**, open the configuration file directly in Notepad or VS Code:
+4. If your version uses a different layout, check **Settings → Desktop app → Manage** beside Extensions for local MCP server management. The labels may vary by version.
+5. If you cannot find **Edit Config**, open this location in File Explorer:
 
 ```text
 %APPDATA%\Claude\claude_desktop_config.json
 ```
 
-If the file does not exist, create it. This is the standard Windows configuration location.
+If the file does not exist, create a new file with that exact name inside the Claude folder.
 
-### 6.3 Add the Solid Edge server configuration
+Open the file in **VS Code** (recommended) or Notepad. In VS Code, you can use **File → Open File** and paste the file location above. VS Code helps highlight JSON formatting errors, but it is not required.
 
-Add this entry inside the mcpServers object:
+### 6.3 Edit the configuration
+
+The configuration tells Claude which program to run and where the Solid Edge MCP project is stored.
+
+In the example below, you only need to replace these paths:
+
+- **uv.exe path:** Replace the example path after `"command"` with the full path you copied in Step 6.1.
+- **Project folder path:** Replace the example path after `"--directory"` with the location of your `SolidEdge-MCP` folder. If you followed this guide, it will normally be inside your Windows user's `GitHub` folder.
+
+Use forward slashes (`/`) in the JSON paths, as shown below.
+
+**If this is a new or empty configuration file**, use the complete example below. Replace `YOUR_NAME` with your Windows username and check both paths against your computer:
 
 ```json
 {
@@ -261,9 +278,17 @@ Add this entry inside the mcpServers object:
 }
 ```
 
-Replace the command path with the full path to uv.exe from Step 6.1. Replace YOUR_NAME with your Windows username. Use forward slashes in JSON paths.
+**If the file already contains other MCP servers**, keep them. Add the `"solidedge"` entry inside the existing `"mcpServers"` object, separated from other entries with a comma. Do not create a second `"mcpServers"` object or replace your existing settings.
 
-If you already have other MCP servers configured, do not replace the entire file. Add solidedge inside the existing mcpServers object, with commas where required. Save the file and check the JSON braces, quotation marks and commas.
+Before saving, check that:
+
+- The `uv.exe` path points to the actual file on your computer.
+- The project folder path points to the `SolidEdge-MCP` folder.
+- Every opening brace has a matching closing brace.
+- Property names and text values use double quotation marks.
+- Entries are separated by commas, but there is no comma after the final entry.
+
+Save the file. If VS Code shows a red underline or error indicator, check the nearby JSON punctuation.
 
 ## 7. Restart Claude Desktop and check the connection
 
