@@ -124,11 +124,4 @@ The LLM may need several tool calls—for example, to create a sketch, add geome
 - Geometry, dimensions, constraints, material choices and engineering requirements still need validation.
 - The user remains responsible for checking design intent, manufacturability, safety and correctness.
 
-## 6. Knowledge checkpoint
-
-1. What does MCP stand for, and what problem does it solve?
-2. What is the difference between the MCP client and MCP server?
-3. How can MCP change the way a user interacts with Solid Edge?
-4. Why must a user inspect the final model even if a tool reports success?
-
 **Remember:** MCP provides another way to interact with supported Solid Edge operations. It does not replace Solid Edge, CAD knowledge or engineering judgement.
