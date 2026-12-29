@@ -27,7 +27,7 @@ Avoid saying only:
 
 Instead, identify the difference:
 
-> The hole is too close to the left edge. Move its centre 5 mm to the right. Keep the plate dimensions and the other three holes unchanged.
+> The hole is too close to the left edge. Move it to the right and align its centre with the centres of the other holes. Keep the plate dimensions and the other holes unchanged.
 
 ## 3. Make focused changes
 
