@@ -55,6 +55,7 @@ For a larger design, check each stage before continuing:
 Good iterative prompting can also reduce the number of tokens used during a design conversation. The aim is not to make every prompt as short as possible. It is to avoid sending information the LLM does not need.
 
 - **Build on the conversation:** Refer to the existing model and earlier decisions instead of repeating the full design description.
+- **Use relevant context from previous work:** Depending on the LLM platform and its memory settings, it may be able to use preferences or decisions from earlier projects. For example, after working on a streetlight with internal electrical wiring, the LLM may suggest including internal electrical components when developing a computer mouse. You can use these suggestions as a starting point, but always check whether they are relevant to your new design.
 - **Be focused:** Ask for the specific change, explanation or check you need. Avoid requesting long explanations when a short answer is enough.
 - **Group related changes when appropriate:** If several small changes are clear and belong together, request them in one instruction. Keep unrelated or risky operations separate so you can inspect the result.
 - **Avoid unnecessary repetition:** If an operation has failed, understand the error before asking the LLM to try again. Do not repeatedly request the same action without changing anything.
