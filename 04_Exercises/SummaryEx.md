@@ -1,6 +1,6 @@
 # Summary — Exercises
 
-This folder contains short activities for practising Solid Edge MCP.
+This folder contains practical activities for learning Solid Edge and exploring MCP-assisted CAD.
 
 ## Set up your project folder
 
