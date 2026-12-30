@@ -31,7 +31,11 @@ Make a small table leg with a **peg** on top. The peg will fit into the tabletop
 
 ### 1. Sketch the leg
 
-Create a new **ISO Metric Part**, then choose **Circle by Center Point**.
+Click the **File** tab at the top left, then click **New**. You will see the options for creating a new **ISO Metric Part** or **ISO Metric Assembly**.
+
+<img src="images/file_new_menu.png" alt="File tab with New selected, showing ISO Metric Part and ISO Metric Assembly" width="420">
+
+Choose **ISO Metric Part**, then choose the **Circle by Center Point** tool.
 
 <img src="images/new_iso_metric_part.png" alt="ISO Metric Part template" width="380"> <img src="images/leg_02_circle_tool.png" alt="Circle by Center Point tool" width="90">
 

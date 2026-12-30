@@ -29,7 +29,7 @@ This picture shows the hole positions before the corners are rounded.
 
 ### 1. Make the board
 
-Create a new **ISO Metric Part** and choose **Rectangle by Center**.
+Go to **File** > **New** and choose **ISO Metric Part**. Then choose the **Rectangle by Center** tool.
 
 <img src="images/new_iso_metric_part.png" alt="ISO Metric Part template" width="380"> <img src="images/top_02_rectangle_tool.png" alt="Rectangle by Center tool icon">
 

@@ -30,7 +30,7 @@ You will build the table **upside down**, because the legs are easier to attach 
 
 ### 1. Add the parts
 
-Create a new **ISO Metric Assembly**.
+Go to **File** > **New** and choose **ISO Metric Assembly**.
 
 <img src="images/asm_01_new_assembly.png" alt="ISO Metric Assembly template" width="380">
 
