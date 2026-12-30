@@ -17,7 +17,7 @@ You do not need to use every prompt or follow them in order. Choose one that int
 
 ---
 
-## Assembly Learning
+## Assembly Exercises
 
 ### Project 01 — Design a Cup
 
