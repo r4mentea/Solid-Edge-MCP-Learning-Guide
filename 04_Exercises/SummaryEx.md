@@ -2,9 +2,18 @@
 
 This folder contains short activities for practising Solid Edge MCP.
 
-- **[Feature Learning](01_Feature_Learning/SummaryFL.md)** — practise individual modelling operations, from creating a solid to adding repeated features.
+## Set up your project folder
+
+Before starting any exercise, create a folder for the files you make, such as `Solid_Edge_Learning` in your Documents folder.
+
+- Save your parts and assemblies there so they are easy to find.
+- Make a subfolder for each project, such as `Table`.
+- Keep an assembly and its parts together. Moving or renaming a part can break the link to its assembly.
+- When using MCP, tell the LLM the full folder path so it knows where to save.
+
+## Exercises
+
+- **[Manual CAD Basics](01_Manual_CAD_Basics/SummaryMC.md)** — build a small table by hand, then try the same task with MCP.
 - **[Assembly Learning](02_Assembly_learning/SummaryAL.md)** — explore product design, separate components, fit and practical engineering considerations.
 
-Start with each challenge, experiment with your own prompts and inspect the result in Solid Edge.
-
-If you are unsure what to try next, use the [Guiding Prompts](Guiding_Prompts.md) for ideas. Adapt them to your design or use them to think of your own questions.
+If you are unsure what to try next, use the [Guiding Prompts](Guiding_Prompts.md) for ideas.

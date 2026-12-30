@@ -11,7 +11,7 @@ Designed for beginners, engineering students and engineers who want to understan
 | 1. Foundations | What MCP is and how it connects an LLM to Solid Edge | Understand the basic architecture and see MCP in action |
 | 2. Setup and connection | Install the required software and connect an LLM client | Establish a working local connection |
 | 3. Prompt learning | Start conversations, refine models and question design decisions | Communicate ideas and develop them through iteration |
-| 4. Exercises | Practise CAD features and create multi-part designs | Apply MCP to practical modelling and assembly challenges |
+| 4. Exercises | Build a simple table by hand, then use MCP to create multi-part designs | Understand basic CAD steps and apply MCP to practical modelling and assembly challenges |
 | 5. Limitations | Learn about issues observed during Solid Edge MCP testing | Know what to watch out for when using certain operations |
 
 > **Our learning principle:** Start with what you know, ask about what you don't know, and build towards what you imagine.
@@ -38,7 +38,7 @@ These guides use a local MCP server over STDIO. The available connection methods
 
 ### 4. Exercises
 - [Exercises overview](04_Exercises/SummaryEx.md)
-- [Feature Learning](04_Exercises/01_Feature_Learning/SummaryFL.md) — practise individual modelling operations.
+- [Manual CAD Basics](04_Exercises/01_Manual_CAD_Basics/SummaryMC.md) — build a small table by hand, then try it with MCP.
 - [Assembly Learning](04_Exercises/02_Assembly_learning/SummaryAL.md) — explore products made from separate parts.
 - [Guiding Prompts](04_Exercises/Guiding_Prompts.md) — optional ideas to help you explore each exercise.
 
@@ -60,7 +60,7 @@ These guides use a local MCP server over STDIO. The available connection methods
 - `01_Foundations/` — MCP concepts, introduction and server architecture.
 - `02_Setup_and_Connection/` — Solid Edge installation and LLM client setup guides.
 - `03_Prompt_Learning/` — prompting, model refinement and engineering thinking.
-- `04_Exercises/01_Feature_Learning/` — individual CAD feature exercises.
+- `04_Exercises/01_Manual_CAD_Basics/` — manual modelling and assembly, then the same task with MCP.
 - `04_Exercises/02_Assembly_learning/` — product and engineering assembly exercises.
 - `04_Exercises/Guiding_Prompts.md` — optional prompt ideas for the exercises.
 - `05_Limitations/` — known issues observed while using the Solid Edge MCP server.

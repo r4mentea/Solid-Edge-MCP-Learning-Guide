@@ -2,6 +2,8 @@
 
 Explore how separate parts can be combined into useful products and engineering designs.
 
+Save your work in your [project folder](../SummaryEx.md#set-up-your-project-folder).
+
 ## Starter projects
 
 | Project | What you will explore |

@@ -6,31 +6,14 @@ You do not need to use every prompt or follow them in order. Choose one that int
 
 ---
 
-## Feature Learning
+## Manual CAD Basics
 
-### Exercise 01 — Sketch and Extrude a Block
+### Exercise 04 — Try It with MCP
 
-- What happens if I change the extrusion height?
-- Can I change the rectangle's dimensions?
-- What other shapes could I create using an extrusion?
-
-### Exercise 02 — Cut a Centred Through-Hole
-
-- Can I change this through-hole into a blind hole?
-- What happens if I change the hole diameter?
-- How can I position more than one hole?
-
-### Exercise 03 — Fillet and Chamfer Edges
-
-- What is the difference between a fillet and a chamfer?
-- Can I apply the feature to only selected edges?
-- How does changing the radius or chamfer size affect the part?
-
-### Exercise 04 — Create and Pattern Holes
-
-- Can I change the number of holes or their spacing?
-- Could a circular pattern work better for this part?
-- Where might repeated holes be useful in a real product?
+- How could I describe the way the leg fits into the tabletop?
+- Can you explain your plan before you start building?
+- Can you measure the parts and compare them with the sizes I gave you?
+- What could I ask for if a leg is not touching the tabletop?
 
 ---
 
