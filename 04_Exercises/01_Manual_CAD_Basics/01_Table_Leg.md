@@ -31,9 +31,9 @@ Make a small table leg with a **peg** on top. The peg will fit into the tabletop
 
 ### 1. Sketch the leg
 
-Create a **New Part**, then choose **Circle by Center Point**.
+Create a new **ISO Metric Part**, then choose **Circle by Center Point**.
 
-<img src="images/leg_01_new_part.png" alt="New Part in the Solid Edge start menu" width="150"> <img src="images/leg_02_circle_tool.png" alt="Circle by Center Point tool" width="90">
+<img src="images/new_iso_metric_part.png" alt="ISO Metric Part template" width="380"> <img src="images/leg_02_circle_tool.png" alt="Circle by Center Point tool" width="90">
 
 Hover over the **Top (xy)** plane and press **F3** to lock it. Locking keeps your sketch on that plane.
 
