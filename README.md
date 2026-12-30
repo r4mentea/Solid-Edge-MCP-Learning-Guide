@@ -39,7 +39,7 @@ These guides use a local MCP server over STDIO. The available connection methods
 ### 4. Exercises
 - [Exercises overview](04_Exercises/SummaryEx.md)
 - [Manual CAD Basics](04_Exercises/01_Manual_CAD_Basics/SummaryMC.md) — build a small table by hand, then try it with MCP.
-- [Assembly Learning](04_Exercises/02_Assembly_learning/SummaryAL.md) — explore products made from separate parts.
+- [Assembly Exercises](04_Exercises/02_Assembly_Exercises/SummaryAE.md) — explore products made from separate parts.
 - [Guiding Prompts](04_Exercises/Guiding_Prompts.md) — optional ideas to help you explore each exercise.
 
 ### 5. Limitations
@@ -61,7 +61,7 @@ These guides use a local MCP server over STDIO. The available connection methods
 - `02_Setup_and_Connection/` — Solid Edge installation and LLM client setup guides.
 - `03_Prompt_Learning/` — prompting, model refinement and engineering thinking.
 - `04_Exercises/01_Manual_CAD_Basics/` — manual modelling and assembly, then the same task with MCP.
-- `04_Exercises/02_Assembly_learning/` — product and engineering assembly exercises.
+- `04_Exercises/02_Assembly_Exercises/` — product and engineering assembly exercises.
 - `04_Exercises/Guiding_Prompts.md` — optional prompt ideas for the exercises.
 - `05_Limitations/` — known issues observed while using the Solid Edge MCP server.
 - `charts/` — SVG diagrams used throughout the learning materials.
