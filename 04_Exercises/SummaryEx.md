@@ -14,6 +14,6 @@ Before starting any exercise, create a folder for the files you make, such as `S
 ## Exercises
 
 - **[Manual CAD Basics](01_Manual_CAD_Basics/SummaryMC.md)** — build a small table by hand, then try the same task with MCP.
-- **[Assembly Learning](02_Assembly_learning/SummaryAL.md)** — explore product design, separate components, fit and practical engineering considerations.
+- **[Assembly Exercises](02_Assembly_Exercises/SummaryAE.md)** — explore product design, separate components, fit and practical engineering considerations.
 
 If you are unsure what to try next, use the [Guiding Prompts](Guiding_Prompts.md) for ideas.
